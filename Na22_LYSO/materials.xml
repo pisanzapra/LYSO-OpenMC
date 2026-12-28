@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" name="LYSO">
+    <density value="7.1" units="g/cm3"/>
+    <nuclide name="Lu175" wo="0.6914441792328436"/>
+    <nuclide name="Lu176" wo="0.01855582076715628"/>
+    <nuclide name="Y89" wo="0.04"/>
+    <nuclide name="Si28" wo="0.06431146209798573"/>
+    <nuclide name="Si29" wo="0.003382225204950477"/>
+    <nuclide name="Si30" wo="0.00230631269706379"/>
+    <nuclide name="O16" wo="0.17952243710569785"/>
+    <nuclide name="O17" wo="7.248319873662437e-05"/>
+    <nuclide name="O18" wo="0.0004050796955655241"/>
+  </material>
+</materials>

@@ -1,0 +1,11 @@
+{
+  "case": "flood_100k_s3",
+  "source": "flood",
+  "n_geom": 24,
+  "n_tally": 24,
+  "batches": 10,
+  "particles": 10000,
+  "histories": 100000,
+  "seed": 3,
+  "purpose": "100k ↔ 1M yakınsamasını bağımsız örneklemle tekrarlar"
+}

@@ -1,0 +1,11 @@
+{
+  "case": "guard_1M_s2",
+  "source": "flood",
+  "n_geom": 28,
+  "n_tally": 24,
+  "batches": 100,
+  "particles": 10000,
+  "histories": 1000000,
+  "seed": 2,
+  "purpose": "Guard ring, referans flood_1M_s1'den bağımsız"
+}

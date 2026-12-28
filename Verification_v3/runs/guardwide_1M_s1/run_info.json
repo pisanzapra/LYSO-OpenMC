@@ -1,0 +1,12 @@
+{
+  "case": "guardwide_1M_s1",
+  "source": "flood",
+  "n_geom": 28,
+  "source_half_width_cm": 2.52,
+  "n_tally": 24,
+  "batches": 100,
+  "particles": 10000,
+  "histories": 1000000,
+  "seed": 1,
+  "purpose": "Guard ring + genişletilmiş kaynak (±2.52 cm); yalnız normalize şekil karşılaştırması için"
+}

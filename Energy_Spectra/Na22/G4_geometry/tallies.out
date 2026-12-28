@@ -1,0 +1,4503 @@
+ =================>     TALLY 1: NA22 PULSE HEIGHT G4     <=================
+
+ Cell 1
+   Incoming Energy [0, 1000)
+     Total Material
+       pulse-height                         0.826886 +/- 0.000402941
+   Incoming Energy [1000, 2000)
+     Total Material
+       pulse-height                         0.000104 +/- 1.05333e-05
+   Incoming Energy [2000, 3000)
+     Total Material
+       pulse-height                         0.000116 +/- 1.10755e-05
+   Incoming Energy [3000, 4000)
+     Total Material
+       pulse-height                         0.000148 +/- 1.20168e-05
+   Incoming Energy [4000, 5000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.02193e-05
+   Incoming Energy [5000, 6000)
+     Total Material
+       pulse-height                         0.000129 +/- 1.19168e-05
+   Incoming Energy [6000, 7000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.08855e-05
+   Incoming Energy [7000, 8000)
+     Total Material
+       pulse-height                         0.000149 +/- 1.25122e-05
+   Incoming Energy [8000, 9000)
+     Total Material
+       pulse-height                         0.000139 +/- 1.13614e-05
+   Incoming Energy [9000, 10000)
+     Total Material
+       pulse-height                         0.000151 +/- 1.23497e-05
+   Incoming Energy [10000, 11000)
+     Total Material
+       pulse-height                         0.000146 +/- 1.15837e-05
+   Incoming Energy [11000, 12000)
+     Total Material
+       pulse-height                         0.000139 +/- 1.22181e-05
+   Incoming Energy [12000, 13000)
+     Total Material
+       pulse-height                         0.000129 +/- 1.08521e-05
+   Incoming Energy [13000, 14000)
+     Total Material
+       pulse-height                         0.000158 +/- 1.28062e-05
+   Incoming Energy [14000, 15000)
+     Total Material
+       pulse-height                         0.000156 +/- 1.16619e-05
+   Incoming Energy [15000, 16000)
+     Total Material
+       pulse-height                         0.000155 +/- 1.19236e-05
+   Incoming Energy [16000, 17000)
+     Total Material
+       pulse-height                         0.000173 +/- 1.24604e-05
+   Incoming Energy [17000, 18000)
+     Total Material
+       pulse-height                         0.000136 +/- 1.25142e-05
+   Incoming Energy [18000, 19000)
+     Total Material
+       pulse-height                         0.000153 +/- 1.31391e-05
+   Incoming Energy [19000, 20000)
+     Total Material
+       pulse-height                         0.000144 +/- 1.1575e-05
+   Incoming Energy [20000, 21000)
+     Total Material
+       pulse-height                         0.000161 +/- 1.28625e-05
+   Incoming Energy [21000, 22000)
+     Total Material
+       pulse-height                         0.000144 +/- 1.24981e-05
+   Incoming Energy [22000, 23000)
+     Total Material
+       pulse-height                         0.000157 +/- 1.26535e-05
+   Incoming Energy [23000, 24000)
+     Total Material
+       pulse-height                         0.000167 +/- 1.28751e-05
+   Incoming Energy [24000, 25000)
+     Total Material
+       pulse-height                         0.000169 +/- 1.30031e-05
+   Incoming Energy [25000, 26000)
+     Total Material
+       pulse-height                         0.000149 +/- 1.07774e-05
+   Incoming Energy [26000, 27000)
+     Total Material
+       pulse-height                         0.000166 +/- 1.32741e-05
+   Incoming Energy [27000, 28000)
+     Total Material
+       pulse-height                         0.000163 +/- 1.34581e-05
+   Incoming Energy [28000, 29000)
+     Total Material
+       pulse-height                         0.000172 +/- 1.42899e-05
+   Incoming Energy [29000, 30000)
+     Total Material
+       pulse-height                         0.000165 +/- 1.38808e-05
+   Incoming Energy [30000, 31000)
+     Total Material
+       pulse-height                         0.000148 +/- 1.29084e-05
+   Incoming Energy [31000, 32000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.21123e-05
+   Incoming Energy [32000, 33000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.21954e-05
+   Incoming Energy [33000, 34000)
+     Total Material
+       pulse-height                         0.000159 +/- 1.15553e-05
+   Incoming Energy [34000, 35000)
+     Total Material
+       pulse-height                         0.000158 +/- 1.13867e-05
+   Incoming Energy [35000, 36000)
+     Total Material
+       pulse-height                         0.000145 +/- 1.14922e-05
+   Incoming Energy [36000, 37000)
+     Total Material
+       pulse-height                         0.000162 +/- 1.43393e-05
+   Incoming Energy [37000, 38000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.20483e-05
+   Incoming Energy [38000, 39000)
+     Total Material
+       pulse-height                         0.00014 +/- 1.24722e-05
+   Incoming Energy [39000, 40000)
+     Total Material
+       pulse-height                         0.000157 +/- 1.27331e-05
+   Incoming Energy [40000, 41000)
+     Total Material
+       pulse-height                         0.000146 +/- 1.20956e-05
+   Incoming Energy [41000, 42000)
+     Total Material
+       pulse-height                         0.000151 +/- 1.34461e-05
+   Incoming Energy [42000, 43000)
+     Total Material
+       pulse-height                         0.000156 +/- 1.12205e-05
+   Incoming Energy [43000, 44000)
+     Total Material
+       pulse-height                         0.00014 +/- 1.10096e-05
+   Incoming Energy [44000, 45000)
+     Total Material
+       pulse-height                         0.000153 +/- 1.31391e-05
+   Incoming Energy [45000, 46000)
+     Total Material
+       pulse-height                         0.000151 +/- 1.28311e-05
+   Incoming Energy [46000, 47000)
+     Total Material
+       pulse-height                         0.000129 +/- 1.07586e-05
+   Incoming Energy [47000, 48000)
+     Total Material
+       pulse-height                         0.000158 +/- 1.24056e-05
+   Incoming Energy [48000, 49000)
+     Total Material
+       pulse-height                         0.000144 +/- 1.17482e-05
+   Incoming Energy [49000, 50000)
+     Total Material
+       pulse-height                         0.000133 +/- 1.23954e-05
+   Incoming Energy [50000, 51000)
+     Total Material
+       pulse-height                         0.000147 +/- 1.26695e-05
+   Incoming Energy [51000, 52000)
+     Total Material
+       pulse-height                         0.000145 +/- 1.1044e-05
+   Incoming Energy [52000, 53000)
+     Total Material
+       pulse-height                         0.000133 +/- 1.18112e-05
+   Incoming Energy [53000, 54000)
+     Total Material
+       pulse-height                         0.000151 +/- 1.24312e-05
+   Incoming Energy [54000, 55000)
+     Total Material
+       pulse-height                         0.000161 +/- 1.1e-05
+   Incoming Energy [55000, 56000)
+     Total Material
+       pulse-height                         0.000155 +/- 1.17529e-05
+   Incoming Energy [56000, 57000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.3033e-05
+   Incoming Energy [57000, 58000)
+     Total Material
+       pulse-height                         0.000146 +/- 1.22615e-05
+   Incoming Energy [58000, 59000)
+     Total Material
+       pulse-height                         0.000157 +/- 1.21651e-05
+   Incoming Energy [59000, 60000)
+     Total Material
+       pulse-height                         0.000144 +/- 1.21705e-05
+   Incoming Energy [60000, 61000)
+     Total Material
+       pulse-height                         0.000144 +/- 1.00825e-05
+   Incoming Energy [61000, 62000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.14464e-05
+   Incoming Energy [62000, 63000)
+     Total Material
+       pulse-height                         0.000124 +/- 1.04563e-05
+   Incoming Energy [63000, 64000)
+     Total Material
+       pulse-height                         0.000148 +/- 1.38155e-05
+   Incoming Energy [64000, 65000)
+     Total Material
+       pulse-height                         0.00014 +/- 1.19764e-05
+   Incoming Energy [65000, 66000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.16943e-05
+   Incoming Energy [66000, 67000)
+     Total Material
+       pulse-height                         0.000149 +/- 1.15027e-05
+   Incoming Energy [67000, 68000)
+     Total Material
+       pulse-height                         0.000125 +/- 1.0088e-05
+   Incoming Energy [68000, 69000)
+     Total Material
+       pulse-height                         0.000173 +/- 1.22148e-05
+   Incoming Energy [69000, 70000)
+     Total Material
+       pulse-height                         0.000155 +/- 1.16667e-05
+   Incoming Energy [70000, 71000)
+     Total Material
+       pulse-height                         0.000146 +/- 1.25062e-05
+   Incoming Energy [71000, 72000)
+     Total Material
+       pulse-height                         0.000142 +/- 1.23239e-05
+   Incoming Energy [72000, 73000)
+     Total Material
+       pulse-height                         0.000152 +/- 1.0776e-05
+   Incoming Energy [73000, 74000)
+     Total Material
+       pulse-height                         0.000124 +/- 1.09286e-05
+   Incoming Energy [74000, 75000)
+     Total Material
+       pulse-height                         0.000135 +/- 1.14922e-05
+   Incoming Energy [75000, 76000)
+     Total Material
+       pulse-height                         0.000132 +/- 1.12708e-05
+   Incoming Energy [76000, 77000)
+     Total Material
+       pulse-height                         0.000149 +/- 1.20181e-05
+   Incoming Energy [77000, 78000)
+     Total Material
+       pulse-height                         0.000139 +/- 1.18828e-05
+   Incoming Energy [78000, 79000)
+     Total Material
+       pulse-height                         0.000132 +/- 1.25433e-05
+   Incoming Energy [79000, 80000)
+     Total Material
+       pulse-height                         0.00015 +/- 1.23501e-05
+   Incoming Energy [80000, 81000)
+     Total Material
+       pulse-height                         0.00015 +/- 1.19342e-05
+   Incoming Energy [81000, 82000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.012e-05
+   Incoming Energy [82000, 83000)
+     Total Material
+       pulse-height                         0.00016 +/- 1.3484e-05
+   Incoming Energy [83000, 84000)
+     Total Material
+       pulse-height                         0.000135 +/- 1.08595e-05
+   Incoming Energy [84000, 85000)
+     Total Material
+       pulse-height                         0.000154 +/- 1.11392e-05
+   Incoming Energy [85000, 86000)
+     Total Material
+       pulse-height                         0.000134 +/- 9.86986e-06
+   Incoming Energy [86000, 87000)
+     Total Material
+       pulse-height                         0.00016 +/- 1.14592e-05
+   Incoming Energy [87000, 88000)
+     Total Material
+       pulse-height                         0.000125 +/- 1.0384e-05
+   Incoming Energy [88000, 89000)
+     Total Material
+       pulse-height                         0.000134 +/- 1.3121e-05
+   Incoming Energy [89000, 90000)
+     Total Material
+       pulse-height                         0.000122 +/- 1.0971e-05
+   Incoming Energy [90000, 91000)
+     Total Material
+       pulse-height                         0.000147 +/- 1.40314e-05
+   Incoming Energy [91000, 92000)
+     Total Material
+       pulse-height                         0.000138 +/- 1.22911e-05
+   Incoming Energy [92000, 93000)
+     Total Material
+       pulse-height                         0.00015 +/- 1.20185e-05
+   Incoming Energy [93000, 94000)
+     Total Material
+       pulse-height                         0.000133 +/- 1.13756e-05
+   Incoming Energy [94000, 95000)
+     Total Material
+       pulse-height                         0.000151 +/- 1.15027e-05
+   Incoming Energy [95000, 96000)
+     Total Material
+       pulse-height                         0.000142 +/- 1.12079e-05
+   Incoming Energy [96000, 97000)
+     Total Material
+       pulse-height                         0.000149 +/- 1.12362e-05
+   Incoming Energy [97000, 98000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.13578e-05
+   Incoming Energy [98000, 99000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.05044e-05
+   Incoming Energy [99000, 100000)
+     Total Material
+       pulse-height                         0.000154 +/- 1.21788e-05
+   Incoming Energy [100000, 101000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.08321e-05
+   Incoming Energy [101000, 102000)
+     Total Material
+       pulse-height                         0.000143 +/- 1.40169e-05
+   Incoming Energy [102000, 103000)
+     Total Material
+       pulse-height                         0.000122 +/- 1.00081e-05
+   Incoming Energy [103000, 104000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.22148e-05
+   Incoming Energy [104000, 105000)
+     Total Material
+       pulse-height                         0.000129 +/- 1.19168e-05
+   Incoming Energy [105000, 106000)
+     Total Material
+       pulse-height                         0.000136 +/- 1.1328e-05
+   Incoming Energy [106000, 107000)
+     Total Material
+       pulse-height                         0.000139 +/- 1.19675e-05
+   Incoming Energy [107000, 108000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.26087e-05
+   Incoming Energy [108000, 109000)
+     Total Material
+       pulse-height                         0.000133 +/- 1.20651e-05
+   Incoming Energy [109000, 110000)
+     Total Material
+       pulse-height                         0.000133 +/- 1.10147e-05
+   Incoming Energy [110000, 111000)
+     Total Material
+       pulse-height                         0.000166 +/- 1.17396e-05
+   Incoming Energy [111000, 112000)
+     Total Material
+       pulse-height                         0.000156 +/- 1.47244e-05
+   Incoming Energy [112000, 113000)
+     Total Material
+       pulse-height                         0.000151 +/- 1.2185e-05
+   Incoming Energy [113000, 114000)
+     Total Material
+       pulse-height                         0.000143 +/- 1.37257e-05
+   Incoming Energy [114000, 115000)
+     Total Material
+       pulse-height                         0.000147 +/- 1.10513e-05
+   Incoming Energy [115000, 116000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.27679e-05
+   Incoming Energy [116000, 117000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.14256e-05
+   Incoming Energy [117000, 118000)
+     Total Material
+       pulse-height                         0.000151 +/- 1.29876e-05
+   Incoming Energy [118000, 119000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.1404e-05
+   Incoming Energy [119000, 120000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.23157e-05
+   Incoming Energy [120000, 121000)
+     Total Material
+       pulse-height                         0.000167 +/- 1.23954e-05
+   Incoming Energy [121000, 122000)
+     Total Material
+       pulse-height                         0.000125 +/- 1.0088e-05
+   Incoming Energy [122000, 123000)
+     Total Material
+       pulse-height                         0.000149 +/- 1.15027e-05
+   Incoming Energy [123000, 124000)
+     Total Material
+       pulse-height                         0.000155 +/- 1.35121e-05
+   Incoming Energy [124000, 125000)
+     Total Material
+       pulse-height                         0.000166 +/- 1.31978e-05
+   Incoming Energy [125000, 126000)
+     Total Material
+       pulse-height                         0.000119 +/- 1.19507e-05
+   Incoming Energy [126000, 127000)
+     Total Material
+       pulse-height                         0.00013 +/- 1.23501e-05
+   Incoming Energy [127000, 128000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.09816e-05
+   Incoming Energy [128000, 129000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.38593e-05
+   Incoming Energy [129000, 130000)
+     Total Material
+       pulse-height                         0.000132 +/- 1.11808e-05
+   Incoming Energy [130000, 131000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.22779e-05
+   Incoming Energy [131000, 132000)
+     Total Material
+       pulse-height                         0.000133 +/- 1.21485e-05
+   Incoming Energy [132000, 133000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.0811e-05
+   Incoming Energy [133000, 134000)
+     Total Material
+       pulse-height                         0.000122 +/- 1.12439e-05
+   Incoming Energy [134000, 135000)
+     Total Material
+       pulse-height                         0.000122 +/- 1.19409e-05
+   Incoming Energy [135000, 136000)
+     Total Material
+       pulse-height                         0.000137 +/- 1.16909e-05
+   Incoming Energy [136000, 137000)
+     Total Material
+       pulse-height                         0.000135 +/- 1.05768e-05
+   Incoming Energy [137000, 138000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.20349e-05
+   Incoming Energy [138000, 139000)
+     Total Material
+       pulse-height                         0.000112 +/- 9.77319e-06
+   Incoming Energy [139000, 140000)
+     Total Material
+       pulse-height                         0.000118 +/- 1.15802e-05
+   Incoming Energy [140000, 141000)
+     Total Material
+       pulse-height                         0.000136 +/- 1.27541e-05
+   Incoming Energy [141000, 142000)
+     Total Material
+       pulse-height                         0.000123 +/- 1.17941e-05
+   Incoming Energy [142000, 143000)
+     Total Material
+       pulse-height                         0.00011 +/- 1.20185e-05
+   Incoming Energy [143000, 144000)
+     Total Material
+       pulse-height                         0.000114 +/- 1.03494e-05
+   Incoming Energy [144000, 145000)
+     Total Material
+       pulse-height                         0.000146 +/- 1.18424e-05
+   Incoming Energy [145000, 146000)
+     Total Material
+       pulse-height                         0.000123 +/- 1.0811e-05
+   Incoming Energy [146000, 147000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.0384e-05
+   Incoming Energy [147000, 148000)
+     Total Material
+       pulse-height                         0.000138 +/- 1.11718e-05
+   Incoming Energy [148000, 149000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.21983e-05
+   Incoming Energy [149000, 150000)
+     Total Material
+       pulse-height                         0.000139 +/- 1.08148e-05
+   Incoming Energy [150000, 151000)
+     Total Material
+       pulse-height                         0.000111 +/- 1.13614e-05
+   Incoming Energy [151000, 152000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.08321e-05
+   Incoming Energy [152000, 153000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.15798e-05
+   Incoming Energy [153000, 154000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.20286e-05
+   Incoming Energy [154000, 155000)
+     Total Material
+       pulse-height                         0.000107 +/- 1.09411e-05
+   Incoming Energy [155000, 156000)
+     Total Material
+       pulse-height                         0.000137 +/- 1.23628e-05
+   Incoming Energy [156000, 157000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.19236e-05
+   Incoming Energy [157000, 158000)
+     Total Material
+       pulse-height                         0.000122 +/- 1.11537e-05
+   Incoming Energy [158000, 159000)
+     Total Material
+       pulse-height                         0.00014 +/- 1.09175e-05
+   Incoming Energy [159000, 160000)
+     Total Material
+       pulse-height                         0.000135 +/- 1.1044e-05
+   Incoming Energy [160000, 161000)
+     Total Material
+       pulse-height                         0.00012 +/- 1.09175e-05
+   Incoming Energy [161000, 162000)
+     Total Material
+       pulse-height                         0.000134 +/- 1.06572e-05
+   Incoming Energy [162000, 163000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.07961e-05
+   Incoming Energy [163000, 164000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.06719e-05
+   Incoming Energy [164000, 165000)
+     Total Material
+       pulse-height                         0.000123 +/- 1.0811e-05
+   Incoming Energy [165000, 166000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.1404e-05
+   Incoming Energy [166000, 167000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.2366e-05
+   Incoming Energy [167000, 168000)
+     Total Material
+       pulse-height                         0.000111 +/- 1.18828e-05
+   Incoming Energy [168000, 169000)
+     Total Material
+       pulse-height                         0.00013 +/- 1.15032e-05
+   Incoming Energy [169000, 170000)
+     Total Material
+       pulse-height                         0.000123 +/- 1.11785e-05
+   Incoming Energy [170000, 171000)
+     Total Material
+       pulse-height                         0.000133 +/- 1.13756e-05
+   Incoming Energy [171000, 172000)
+     Total Material
+       pulse-height                         0.000122 +/- 1.15976e-05
+   Incoming Energy [172000, 173000)
+     Total Material
+       pulse-height                         0.000124 +/- 1.12025e-05
+   Incoming Energy [173000, 174000)
+     Total Material
+       pulse-height                         0.00012 +/- 1.17207e-05
+   Incoming Energy [174000, 175000)
+     Total Material
+       pulse-height                         0.000122 +/- 1.21089e-05
+   Incoming Energy [175000, 176000)
+     Total Material
+       pulse-height                         0.000108 +/- 1.10718e-05
+   Incoming Energy [176000, 177000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.08321e-05
+   Incoming Energy [177000, 178000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.13369e-05
+   Incoming Energy [178000, 179000)
+     Total Material
+       pulse-height                         0.000109 +/- 9.95901e-06
+   Incoming Energy [179000, 180000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.11083e-05
+   Incoming Energy [180000, 181000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.17275e-05
+   Incoming Energy [181000, 182000)
+     Total Material
+       pulse-height                         0.000103 +/- 1.15867e-05
+   Incoming Energy [182000, 183000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.15137e-05
+   Incoming Energy [183000, 184000)
+     Total Material
+       pulse-height                         0.00011 +/- 1.02e-05
+   Incoming Energy [184000, 185000)
+     Total Material
+       pulse-height                         0.000121 +/- 9.45964e-06
+   Incoming Energy [185000, 186000)
+     Total Material
+       pulse-height                         0.000114 +/- 1.06382e-05
+   Incoming Energy [186000, 187000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.05078e-05
+   Incoming Energy [187000, 188000)
+     Total Material
+       pulse-height                         0.000103 +/- 9.79126e-06
+   Incoming Energy [188000, 189000)
+     Total Material
+       pulse-height                         0.000109 +/- 9.43826e-06
+   Incoming Energy [189000, 190000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.13436e-05
+   Incoming Energy [190000, 191000)
+     Total Material
+       pulse-height                         0.000124 +/- 1.1731e-05
+   Incoming Energy [191000, 192000)
+     Total Material
+       pulse-height                         0.000112 +/- 9.876e-06
+   Incoming Energy [192000, 193000)
+     Total Material
+       pulse-height                         0.000108 +/- 1.07007e-05
+   Incoming Energy [193000, 194000)
+     Total Material
+       pulse-height                         0.000114 +/- 9.74628e-06
+   Incoming Energy [194000, 195000)
+     Total Material
+       pulse-height                         0.000114 +/- 1.19781e-05
+   Incoming Energy [195000, 196000)
+     Total Material
+       pulse-height                         0.000117 +/- 1.00559e-05
+   Incoming Energy [196000, 197000)
+     Total Material
+       pulse-height                         0.000141 +/- 1.53145e-05
+   Incoming Energy [197000, 198000)
+     Total Material
+       pulse-height                         0.000124 +/- 1.09286e-05
+   Incoming Energy [198000, 199000)
+     Total Material
+       pulse-height                         0.000122 +/- 1.05964e-05
+   Incoming Energy [199000, 200000)
+     Total Material
+       pulse-height                         0.000103 +/- 9.36952e-06
+   Incoming Energy [200000, 201000)
+     Total Material
+       pulse-height                         0.000104 +/- 1.06287e-05
+   Incoming Energy [201000, 202000)
+     Total Material
+       pulse-height                         0.000111 +/- 1.15378e-05
+   Incoming Energy [202000, 203000)
+     Total Material
+       pulse-height                         9.5e-05 +/- 1.08595e-05
+   Incoming Energy [203000, 204000)
+     Total Material
+       pulse-height                         0.000129 +/- 1.18317e-05
+   Incoming Energy [204000, 205000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.14662e-05
+   Incoming Energy [205000, 206000)
+     Total Material
+       pulse-height                         0.000116 +/- 1.07984e-05
+   Incoming Energy [206000, 207000)
+     Total Material
+       pulse-height                         0.000125 +/- 1.08595e-05
+   Incoming Energy [207000, 208000)
+     Total Material
+       pulse-height                         0.000118 +/- 1.00885e-05
+   Incoming Energy [208000, 209000)
+     Total Material
+       pulse-height                         0.000121 +/- 9.87753e-06
+   Incoming Energy [209000, 210000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.14464e-05
+   Incoming Energy [210000, 211000)
+     Total Material
+       pulse-height                         0.000121 +/- 1.16597e-05
+   Incoming Energy [211000, 212000)
+     Total Material
+       pulse-height                         0.000111 +/- 1.03372e-05
+   Incoming Energy [212000, 213000)
+     Total Material
+       pulse-height                         0.000105 +/- 1.1315e-05
+   Incoming Energy [213000, 214000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.0811e-05
+   Incoming Energy [214000, 215000)
+     Total Material
+       pulse-height                         0.00011 +/- 1.04929e-05
+   Incoming Energy [215000, 216000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.1044e-05
+   Incoming Energy [216000, 217000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.19642e-05
+   Incoming Energy [217000, 218000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.12254e-05
+   Incoming Energy [218000, 219000)
+     Total Material
+       pulse-height                         0.000131 +/- 1.11641e-05
+   Incoming Energy [219000, 220000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.04306e-05
+   Incoming Energy [220000, 221000)
+     Total Material
+       pulse-height                         0.000101 +/- 1.02981e-05
+   Incoming Energy [221000, 222000)
+     Total Material
+       pulse-height                         0.000101 +/- 9.15578e-06
+   Incoming Energy [222000, 223000)
+     Total Material
+       pulse-height                         8.6e-05 +/- 9.21352e-06
+   Incoming Energy [223000, 224000)
+     Total Material
+       pulse-height                         0.000118 +/- 1.05773e-05
+   Incoming Energy [224000, 225000)
+     Total Material
+       pulse-height                         0.000103 +/- 9.79126e-06
+   Incoming Energy [225000, 226000)
+     Total Material
+       pulse-height                         0.000114 +/- 1.11028e-05
+   Incoming Energy [226000, 227000)
+     Total Material
+       pulse-height                         0.000104 +/- 1.03397e-05
+   Incoming Energy [227000, 228000)
+     Total Material
+       pulse-height                         0.000114 +/- 1.03494e-05
+   Incoming Energy [228000, 229000)
+     Total Material
+       pulse-height                         0.00012 +/- 1.1547e-05
+   Incoming Energy [229000, 230000)
+     Total Material
+       pulse-height                         0.000109 +/- 1.06453e-05
+   Incoming Energy [230000, 231000)
+     Total Material
+       pulse-height                         0.000103 +/- 1.09595e-05
+   Incoming Energy [231000, 232000)
+     Total Material
+       pulse-height                         0.000107 +/- 1.04693e-05
+   Incoming Energy [232000, 233000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.15168e-05
+   Incoming Energy [233000, 234000)
+     Total Material
+       pulse-height                         0.000111 +/- 9.62898e-06
+   Incoming Energy [234000, 235000)
+     Total Material
+       pulse-height                         0.000112 +/- 9.56424e-06
+   Incoming Energy [235000, 236000)
+     Total Material
+       pulse-height                         8.5e-05 +/- 8.80484e-06
+   Incoming Energy [236000, 237000)
+     Total Material
+       pulse-height                         0.00011 +/- 9.48151e-06
+   Incoming Energy [237000, 238000)
+     Total Material
+       pulse-height                         9.5e-05 +/- 9.98737e-06
+   Incoming Energy [238000, 239000)
+     Total Material
+       pulse-height                         0.000109 +/- 8.17671e-06
+   Incoming Energy [239000, 240000)
+     Total Material
+       pulse-height                         0.000106 +/- 1.06192e-05
+   Incoming Energy [240000, 241000)
+     Total Material
+       pulse-height                         0.000112 +/- 1.07572e-05
+   Incoming Energy [241000, 242000)
+     Total Material
+       pulse-height                         9.2e-05 +/- 8.83976e-06
+   Incoming Energy [242000, 243000)
+     Total Material
+       pulse-height                         0.000136 +/- 1.15049e-05
+   Incoming Energy [243000, 244000)
+     Total Material
+       pulse-height                         9.9e-05 +/- 1.05883e-05
+   Incoming Energy [244000, 245000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.09779e-05
+   Incoming Energy [245000, 246000)
+     Total Material
+       pulse-height                         9.7e-05 +/- 9.99545e-06
+   Incoming Energy [246000, 247000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.09521e-05
+   Incoming Energy [247000, 248000)
+     Total Material
+       pulse-height                         0.000124 +/- 9.44094e-06
+   Incoming Energy [248000, 249000)
+     Total Material
+       pulse-height                         0.000106 +/- 1.03299e-05
+   Incoming Energy [249000, 250000)
+     Total Material
+       pulse-height                         0.000112 +/- 1.14838e-05
+   Incoming Energy [250000, 251000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.05078e-05
+   Incoming Energy [251000, 252000)
+     Total Material
+       pulse-height                         8.2e-05 +/- 9.5748e-06
+   Incoming Energy [252000, 253000)
+     Total Material
+       pulse-height                         9.8e-05 +/- 8.75941e-06
+   Incoming Energy [253000, 254000)
+     Total Material
+       pulse-height                         0.000208 +/- 1.45422e-05
+   Incoming Energy [254000, 255000)
+     Total Material
+       pulse-height                         9.5e-05 +/- 9.98737e-06
+   Incoming Energy [255000, 256000)
+     Total Material
+       pulse-height                         0.000102 +/- 9.84527e-06
+   Incoming Energy [256000, 257000)
+     Total Material
+       pulse-height                         9.8e-05 +/- 9.94734e-06
+   Incoming Energy [257000, 258000)
+     Total Material
+       pulse-height                         0.000114 +/- 1.1461e-05
+   Incoming Energy [258000, 259000)
+     Total Material
+       pulse-height                         0.000102 +/- 1.03455e-05
+   Incoming Energy [259000, 260000)
+     Total Material
+       pulse-height                         9.8e-05 +/- 9.94734e-06
+   Incoming Energy [260000, 261000)
+     Total Material
+       pulse-height                         9e-05 +/- 9.37437e-06
+   Incoming Energy [261000, 262000)
+     Total Material
+       pulse-height                         8.8e-05 +/- 1.13066e-05
+   Incoming Energy [262000, 263000)
+     Total Material
+       pulse-height                         0.000114 +/- 1.04466e-05
+   Incoming Energy [263000, 264000)
+     Total Material
+       pulse-height                         9.3e-05 +/- 9.7706e-06
+   Incoming Energy [264000, 265000)
+     Total Material
+       pulse-height                         9.2e-05 +/- 1.03162e-05
+   Incoming Energy [265000, 266000)
+     Total Material
+       pulse-height                         9.8e-05 +/- 9.53251e-06
+   Incoming Energy [266000, 267000)
+     Total Material
+       pulse-height                         0.000111 +/- 1.09078e-05
+   Incoming Energy [267000, 268000)
+     Total Material
+       pulse-height                         0.000101 +/- 1.02981e-05
+   Incoming Energy [268000, 269000)
+     Total Material
+       pulse-height                         9.9e-05 +/- 9.58692e-06
+   Incoming Energy [269000, 270000)
+     Total Material
+       pulse-height                         0.000111 +/- 1.0721e-05
+   Incoming Energy [270000, 271000)
+     Total Material
+       pulse-height                         0.000105 +/- 1.09521e-05
+   Incoming Energy [271000, 272000)
+     Total Material
+       pulse-height                         9.7e-05 +/- 1.01956e-05
+   Incoming Energy [272000, 273000)
+     Total Material
+       pulse-height                         9.6e-05 +/- 1.00423e-05
+   Incoming Energy [273000, 274000)
+     Total Material
+       pulse-height                         9.8e-05 +/- 9.09878e-06
+   Incoming Energy [274000, 275000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.06983e-05
+   Incoming Energy [275000, 276000)
+     Total Material
+       pulse-height                         0.000112 +/- 1.01782e-05
+   Incoming Energy [276000, 277000)
+     Total Material
+       pulse-height                         8.9e-05 +/- 8.97753e-06
+   Incoming Energy [277000, 278000)
+     Total Material
+       pulse-height                         9.1e-05 +/- 1.01598e-05
+   Incoming Energy [278000, 279000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.00156e-05
+   Incoming Energy [279000, 280000)
+     Total Material
+       pulse-height                         9.3e-05 +/- 9.23924e-06
+   Incoming Energy [280000, 281000)
+     Total Material
+       pulse-height                         0.000111 +/- 1.03372e-05
+   Incoming Energy [281000, 282000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.05768e-05
+   Incoming Energy [282000, 283000)
+     Total Material
+       pulse-height                         0.000106 +/- 9.82884e-06
+   Incoming Energy [283000, 284000)
+     Total Material
+       pulse-height                         0.000118 +/- 1.086e-05
+   Incoming Energy [284000, 285000)
+     Total Material
+       pulse-height                         9.6e-05 +/- 1.11844e-05
+   Incoming Energy [285000, 286000)
+     Total Material
+       pulse-height                         8.6e-05 +/- 8.76402e-06
+   Incoming Energy [286000, 287000)
+     Total Material
+       pulse-height                         8.8e-05 +/- 9.13203e-06
+   Incoming Energy [287000, 288000)
+     Total Material
+       pulse-height                         0.000102 +/- 1.09157e-05
+   Incoming Energy [288000, 289000)
+     Total Material
+       pulse-height                         9.7e-05 +/- 1.01956e-05
+   Incoming Energy [289000, 290000)
+     Total Material
+       pulse-height                         0.000102 +/- 1.0729e-05
+   Incoming Energy [290000, 291000)
+     Total Material
+       pulse-height                         0.00011 +/- 1.12367e-05
+   Incoming Energy [291000, 292000)
+     Total Material
+       pulse-height                         0.000114 +/- 1.05428e-05
+   Incoming Energy [292000, 293000)
+     Total Material
+       pulse-height                         0.000102 +/- 9.94734e-06
+   Incoming Energy [293000, 294000)
+     Total Material
+       pulse-height                         0.000114 +/- 9.64208e-06
+   Incoming Energy [294000, 295000)
+     Total Material
+       pulse-height                         0.00011 +/- 1.12367e-05
+   Incoming Energy [295000, 296000)
+     Total Material
+       pulse-height                         0.000124 +/- 1.16446e-05
+   Incoming Energy [296000, 297000)
+     Total Material
+       pulse-height                         0.000117 +/- 1.13756e-05
+   Incoming Energy [297000, 298000)
+     Total Material
+       pulse-height                         9.9e-05 +/- 1.18488e-05
+   Incoming Energy [298000, 299000)
+     Total Material
+       pulse-height                         0.000118 +/- 1.04813e-05
+   Incoming Energy [299000, 300000)
+     Total Material
+       pulse-height                         0.000121 +/- 1.24961e-05
+   Incoming Energy [300000, 301000)
+     Total Material
+       pulse-height                         0.000108 +/- 1.04137e-05
+   Incoming Energy [301000, 302000)
+     Total Material
+       pulse-height                         0.000109 +/- 9.54468e-06
+   Incoming Energy [302000, 303000)
+     Total Material
+       pulse-height                         0.00011 +/- 1.10554e-05
+   Incoming Energy [303000, 304000)
+     Total Material
+       pulse-height                         0.000136 +/- 1.0202e-05
+   Incoming Energy [304000, 305000)
+     Total Material
+       pulse-height                         0.000107 +/- 9.7706e-06
+   Incoming Energy [305000, 306000)
+     Total Material
+       pulse-height                         0.00011 +/- 1.05887e-05
+   Incoming Energy [306000, 307000)
+     Total Material
+       pulse-height                         0.000101 +/- 9.58692e-06
+   Incoming Energy [307000, 308000)
+     Total Material
+       pulse-height                         0.000135 +/- 1.32097e-05
+   Incoming Energy [308000, 309000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.11351e-05
+   Incoming Energy [309000, 310000)
+     Total Material
+       pulse-height                         0.000104 +/- 1.01424e-05
+   Incoming Energy [310000, 311000)
+     Total Material
+       pulse-height                         0.000118 +/- 1.12259e-05
+   Incoming Energy [311000, 312000)
+     Total Material
+       pulse-height                         0.00011 +/- 1.19342e-05
+   Incoming Energy [312000, 313000)
+     Total Material
+       pulse-height                         0.000118 +/- 9.98787e-06
+   Incoming Energy [313000, 314000)
+     Total Material
+       pulse-height                         0.000136 +/- 1.17654e-05
+   Incoming Energy [314000, 315000)
+     Total Material
+       pulse-height                         0.000123 +/- 1.14464e-05
+   Incoming Energy [315000, 316000)
+     Total Material
+       pulse-height                         0.000133 +/- 1.24766e-05
+   Incoming Energy [316000, 317000)
+     Total Material
+       pulse-height                         0.000118 +/- 1.06723e-05
+   Incoming Energy [317000, 318000)
+     Total Material
+       pulse-height                         0.00013 +/- 1.24316e-05
+   Incoming Energy [318000, 319000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.10664e-05
+   Incoming Energy [319000, 320000)
+     Total Material
+       pulse-height                         0.000119 +/- 1.15203e-05
+   Incoming Energy [320000, 321000)
+     Total Material
+       pulse-height                         0.000104 +/- 1.154e-05
+   Incoming Energy [321000, 322000)
+     Total Material
+       pulse-height                         0.000104 +/- 1.03397e-05
+   Incoming Energy [322000, 323000)
+     Total Material
+       pulse-height                         0.000128 +/- 1.20672e-05
+   Incoming Energy [323000, 324000)
+     Total Material
+       pulse-height                         0.000116 +/- 1.15225e-05
+   Incoming Energy [324000, 325000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.07923e-05
+   Incoming Energy [325000, 326000)
+     Total Material
+       pulse-height                         0.000112 +/- 9.876e-06
+   Incoming Energy [326000, 327000)
+     Total Material
+       pulse-height                         0.000107 +/- 9.7706e-06
+   Incoming Energy [327000, 328000)
+     Total Material
+       pulse-height                         0.000129 +/- 1.19168e-05
+   Incoming Energy [328000, 329000)
+     Total Material
+       pulse-height                         0.000127 +/- 1.11785e-05
+   Incoming Energy [329000, 330000)
+     Total Material
+       pulse-height                         0.0001 +/- 1.02494e-05
+   Incoming Energy [330000, 331000)
+     Total Material
+       pulse-height                         0.000114 +/- 1.07327e-05
+   Incoming Energy [331000, 332000)
+     Total Material
+       pulse-height                         0.000108 +/- 1.1519e-05
+   Incoming Energy [332000, 333000)
+     Total Material
+       pulse-height                         9.5e-05 +/- 1.06719e-05
+   Incoming Energy [333000, 334000)
+     Total Material
+       pulse-height                         0.000113 +/- 1.1777e-05
+   Incoming Energy [334000, 335000)
+     Total Material
+       pulse-height                         0.000115 +/- 1.04809e-05
+   Incoming Energy [335000, 336000)
+     Total Material
+       pulse-height                         0.000111 +/- 1.04345e-05
+   Incoming Energy [336000, 337000)
+     Total Material
+       pulse-height                         9.6e-05 +/- 1.01424e-05
+   Incoming Energy [337000, 338000)
+     Total Material
+       pulse-height                         0.000109 +/- 1.00599e-05
+   Incoming Energy [338000, 339000)
+     Total Material
+       pulse-height                         0.000109 +/- 9.95901e-06
+   Incoming Energy [339000, 340000)
+     Total Material
+       pulse-height                         9e-05 +/- 9.69223e-06
+   Incoming Energy [340000, 341000)
+     Total Material
+       pulse-height                         9.2e-05 +/- 1.01185e-05
+   Incoming Energy [341000, 342000)
+     Total Material
+       pulse-height                         7.6e-05 +/- 8.54223e-06
+   Incoming Energy [342000, 343000)
+     Total Material
+       pulse-height                         6e-05 +/- 8.0403e-06
+   Incoming Energy [343000, 344000)
+     Total Material
+       pulse-height                         6.5e-05 +/- 7.83349e-06
+   Incoming Energy [344000, 345000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.43538e-06
+   Incoming Energy [345000, 346000)
+     Total Material
+       pulse-height                         5.7e-05 +/- 6.70519e-06
+   Incoming Energy [346000, 347000)
+     Total Material
+       pulse-height                         5.9e-05 +/- 6.83056e-06
+   Incoming Energy [347000, 348000)
+     Total Material
+       pulse-height                         5.7e-05 +/- 8.19645e-06
+   Incoming Energy [348000, 349000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 8.0804e-06
+   Incoming Energy [349000, 350000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.88946e-06
+   Incoming Energy [350000, 351000)
+     Total Material
+       pulse-height                         5.5e-05 +/- 8.57233e-06
+   Incoming Energy [351000, 352000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.55282e-06
+   Incoming Energy [352000, 353000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.85418e-06
+   Incoming Energy [353000, 354000)
+     Total Material
+       pulse-height                         6e-05 +/- 7.52101e-06
+   Incoming Energy [354000, 355000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 7.71395e-06
+   Incoming Energy [355000, 356000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.40707e-06
+   Incoming Energy [356000, 357000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 7.16614e-06
+   Incoming Energy [357000, 358000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.44115e-06
+   Incoming Energy [358000, 359000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.44115e-06
+   Incoming Energy [359000, 360000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.45085e-06
+   Incoming Energy [360000, 361000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 7.00937e-06
+   Incoming Energy [361000, 362000)
+     Total Material
+       pulse-height                         5.7e-05 +/- 7.68772e-06
+   Incoming Energy [362000, 363000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.08359e-06
+   Incoming Energy [363000, 364000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.63325e-06
+   Incoming Energy [364000, 365000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 7.71395e-06
+   Incoming Energy [365000, 366000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.73e-06
+   Incoming Energy [366000, 367000)
+     Total Material
+       pulse-height                         4e-05 +/- 5.68535e-06
+   Incoming Energy [367000, 368000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.75159e-06
+   Incoming Energy [368000, 369000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.73525e-06
+   Incoming Energy [369000, 370000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.73525e-06
+   Incoming Energy [370000, 371000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.39681e-06
+   Incoming Energy [371000, 372000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 7.39847e-06
+   Incoming Energy [372000, 373000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.52811e-06
+   Incoming Energy [373000, 374000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 7.70937e-06
+   Incoming Energy [374000, 375000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.5782e-06
+   Incoming Energy [375000, 376000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.69512e-06
+   Incoming Energy [376000, 377000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.89813e-06
+   Incoming Energy [377000, 378000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.66399e-06
+   Incoming Energy [378000, 379000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.91288e-06
+   Incoming Energy [379000, 380000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.35978e-06
+   Incoming Energy [380000, 381000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 5.89127e-06
+   Incoming Energy [381000, 382000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.69512e-06
+   Incoming Energy [382000, 383000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 5.71724e-06
+   Incoming Energy [383000, 384000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 7.17107e-06
+   Incoming Energy [384000, 385000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.52811e-06
+   Incoming Energy [385000, 386000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.17459e-06
+   Incoming Energy [386000, 387000)
+     Total Material
+       pulse-height                         5.5e-05 +/- 7.83349e-06
+   Incoming Energy [387000, 388000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.41229e-06
+   Incoming Energy [388000, 389000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.88726e-06
+   Incoming Energy [389000, 390000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 5.90412e-06
+   Incoming Energy [390000, 391000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.8698e-06
+   Incoming Energy [391000, 392000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.03239e-06
+   Incoming Energy [392000, 393000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.29532e-06
+   Incoming Energy [393000, 394000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.03023e-06
+   Incoming Energy [394000, 395000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.85418e-06
+   Incoming Energy [395000, 396000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 6.23123e-06
+   Incoming Energy [396000, 397000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 8.09726e-06
+   Incoming Energy [397000, 398000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.96311e-06
+   Incoming Energy [398000, 399000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.41229e-06
+   Incoming Energy [399000, 400000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.44115e-06
+   Incoming Energy [400000, 401000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.22233e-06
+   Incoming Energy [401000, 402000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.43538e-06
+   Incoming Energy [402000, 403000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.88726e-06
+   Incoming Energy [403000, 404000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.0603e-06
+   Incoming Energy [404000, 405000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 7.42028e-06
+   Incoming Energy [405000, 406000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 5.94928e-06
+   Incoming Energy [406000, 407000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.3161e-06
+   Incoming Energy [407000, 408000)
+     Total Material
+       pulse-height                         2.6e-05 +/- 5.04925e-06
+   Incoming Energy [408000, 409000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.49709e-06
+   Incoming Energy [409000, 410000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.1595e-06
+   Incoming Energy [410000, 411000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 5.59942e-06
+   Incoming Energy [411000, 412000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.55282e-06
+   Incoming Energy [412000, 413000)
+     Total Material
+       pulse-height                         2.3e-05 +/- 4.68287e-06
+   Incoming Energy [413000, 414000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 5.87668e-06
+   Incoming Energy [414000, 415000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.86375e-06
+   Incoming Energy [415000, 416000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.40707e-06
+   Incoming Energy [416000, 417000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 7.83929e-06
+   Incoming Energy [417000, 418000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.98917e-06
+   Incoming Energy [418000, 419000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.75159e-06
+   Incoming Energy [419000, 420000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.13554e-06
+   Incoming Energy [420000, 421000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.41573e-06
+   Incoming Energy [421000, 422000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.48552e-06
+   Incoming Energy [422000, 423000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.18253e-06
+   Incoming Energy [423000, 424000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.75159e-06
+   Incoming Energy [424000, 425000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.8698e-06
+   Incoming Energy [425000, 426000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.75159e-06
+   Incoming Energy [426000, 427000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [427000, 428000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.8422e-06
+   Incoming Energy [428000, 429000)
+     Total Material
+       pulse-height                         2.6e-05 +/- 5.43464e-06
+   Incoming Energy [429000, 430000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 6.59354e-06
+   Incoming Energy [430000, 431000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.5149e-06
+   Incoming Energy [431000, 432000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [432000, 433000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.09272e-06
+   Incoming Energy [433000, 434000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.8422e-06
+   Incoming Energy [434000, 435000)
+     Total Material
+       pulse-height                         2.8e-05 +/- 5.14045e-06
+   Incoming Energy [435000, 436000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.1595e-06
+   Incoming Energy [436000, 437000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.64613e-06
+   Incoming Energy [437000, 438000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.72431e-06
+   Incoming Energy [438000, 439000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 4.98381e-06
+   Incoming Energy [439000, 440000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.48276e-06
+   Incoming Energy [440000, 441000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.02519e-06
+   Incoming Energy [441000, 442000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.88359e-06
+   Incoming Energy [442000, 443000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.44115e-06
+   Incoming Energy [443000, 444000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [444000, 445000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.45967e-06
+   Incoming Energy [445000, 446000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.18253e-06
+   Incoming Energy [446000, 447000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.43538e-06
+   Incoming Energy [447000, 448000)
+     Total Material
+       pulse-height                         6.6e-05 +/- 8.31452e-06
+   Incoming Energy [448000, 449000)
+     Total Material
+       pulse-height                         0.000139 +/- 1.26247e-05
+   Incoming Energy [449000, 450000)
+     Total Material
+       pulse-height                         0.000466 +/- 2.1566e-05
+   Incoming Energy [450000, 451000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.08359e-06
+   Incoming Energy [451000, 452000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.54504e-06
+   Incoming Energy [452000, 453000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.42281e-06
+   Incoming Energy [453000, 454000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.54124e-06
+   Incoming Energy [454000, 455000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.17833e-06
+   Incoming Energy [455000, 456000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.89813e-06
+   Incoming Energy [456000, 457000)
+     Total Material
+       pulse-height                         0.000879 +/- 3.03945e-05
+   Incoming Energy [457000, 458000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.1981e-06
+   Incoming Energy [458000, 459000)
+     Total Material
+       pulse-height                         0.000525 +/- 2.25798e-05
+   Incoming Energy [459000, 460000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.42281e-06
+   Incoming Energy [460000, 461000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [461000, 462000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.3715e-06
+   Incoming Energy [462000, 463000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 7.53376e-06
+   Incoming Energy [463000, 464000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.48552e-06
+   Incoming Energy [464000, 465000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.23691e-06
+   Incoming Energy [465000, 466000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.66667e-06
+   Incoming Energy [466000, 467000)
+     Total Material
+       pulse-height                         4e-05 +/- 7.10669e-06
+   Incoming Energy [467000, 468000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.72431e-06
+   Incoming Energy [468000, 469000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.69512e-06
+   Incoming Energy [469000, 470000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.59047e-06
+   Incoming Energy [470000, 471000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.3739e-06
+   Incoming Energy [471000, 472000)
+     Total Material
+       pulse-height                         2.7e-05 +/- 5.09605e-06
+   Incoming Energy [472000, 473000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.07279e-06
+   Incoming Energy [473000, 474000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 6.03943e-06
+   Incoming Energy [474000, 475000)
+     Total Material
+       pulse-height                         5e-05 +/- 7.31679e-06
+   Incoming Energy [475000, 476000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.4346e-06
+   Incoming Energy [476000, 477000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.97892e-06
+   Incoming Energy [477000, 478000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.70519e-06
+   Incoming Energy [478000, 479000)
+     Total Material
+       pulse-height                         2.8e-05 +/- 5.33333e-06
+   Incoming Energy [479000, 480000)
+     Total Material
+       pulse-height                         5e-05 +/- 7.58787e-06
+   Incoming Energy [480000, 481000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 5.5732e-06
+   Incoming Energy [481000, 482000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.13896e-06
+   Incoming Energy [482000, 483000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 6.06697e-06
+   Incoming Energy [483000, 484000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.55282e-06
+   Incoming Energy [484000, 485000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 6.06697e-06
+   Incoming Energy [485000, 486000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.54504e-06
+   Incoming Energy [486000, 487000)
+     Total Material
+       pulse-height                         4e-05 +/- 5.86033e-06
+   Incoming Energy [487000, 488000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.73e-06
+   Incoming Energy [488000, 489000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.64613e-06
+   Incoming Energy [489000, 490000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.44857e-06
+   Incoming Energy [490000, 491000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.33971e-06
+   Incoming Energy [491000, 492000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.64613e-06
+   Incoming Energy [492000, 493000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [493000, 494000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.03023e-06
+   Incoming Energy [494000, 495000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 6.58971e-06
+   Incoming Energy [495000, 496000)
+     Total Material
+       pulse-height                         2.6e-05 +/- 5.24549e-06
+   Incoming Energy [496000, 497000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.45967e-06
+   Incoming Energy [497000, 498000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 5.41603e-06
+   Incoming Energy [498000, 499000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.09272e-06
+   Incoming Energy [499000, 500000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.47918e-06
+   Incoming Energy [500000, 501000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.21094e-06
+   Incoming Energy [501000, 502000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.30135e-06
+   Incoming Energy [502000, 503000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 7.15203e-06
+   Incoming Energy [503000, 504000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.39681e-06
+   Incoming Energy [504000, 505000)
+     Total Material
+       pulse-height                         2.8e-05 +/- 5.14045e-06
+   Incoming Energy [505000, 506000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.40707e-06
+   Incoming Energy [506000, 507000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 5.777e-06
+   Incoming Energy [507000, 508000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.101e-06
+   Incoming Energy [508000, 509000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 6.11671e-06
+   Incoming Energy [509000, 510000)
+     Total Material
+       pulse-height                         4e-05 +/- 5.86033e-06
+   Incoming Energy [510000, 511000)
+     Total Material
+       pulse-height                         0.071589 +/- 0.000278197
+   Incoming Energy [511000, 512000)
+     Total Material
+       pulse-height                         0.000351 +/- 1.87215e-05
+   Incoming Energy [512000, 513000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 4.89898e-06
+   Incoming Energy [513000, 514000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.39681e-06
+   Incoming Energy [514000, 515000)
+     Total Material
+       pulse-height                         2.4e-05 +/- 4.73969e-06
+   Incoming Energy [515000, 516000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.88726e-06
+   Incoming Energy [516000, 517000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.65074e-06
+   Incoming Energy [517000, 518000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.80056e-06
+   Incoming Energy [518000, 519000)
+     Total Material
+       pulse-height                         2.8e-05 +/- 5.8741e-06
+   Incoming Energy [519000, 520000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 5.74192e-06
+   Incoming Energy [520000, 521000)
+     Total Material
+       pulse-height                         2.8e-05 +/- 4.94004e-06
+   Incoming Energy [521000, 522000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.66667e-06
+   Incoming Energy [522000, 523000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.66399e-06
+   Incoming Energy [523000, 524000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 6.27968e-06
+   Incoming Energy [524000, 525000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [525000, 526000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.75159e-06
+   Incoming Energy [526000, 527000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [527000, 528000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.5732e-06
+   Incoming Energy [528000, 529000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.1595e-06
+   Incoming Energy [529000, 530000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.66667e-06
+   Incoming Energy [530000, 531000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.3715e-06
+   Incoming Energy [531000, 532000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.13554e-06
+   Incoming Energy [532000, 533000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 5.92461e-06
+   Incoming Energy [533000, 534000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.69512e-06
+   Incoming Energy [534000, 535000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.01261e-06
+   Incoming Energy [535000, 536000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 4.64823e-06
+   Incoming Energy [536000, 537000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 6.27968e-06
+   Incoming Energy [537000, 538000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.69388e-06
+   Incoming Energy [538000, 539000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.66667e-06
+   Incoming Energy [539000, 540000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.01261e-06
+   Incoming Energy [540000, 541000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.65074e-06
+   Incoming Energy [541000, 542000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.3286e-06
+   Incoming Energy [542000, 543000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.83056e-06
+   Incoming Energy [543000, 544000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.94588e-06
+   Incoming Energy [544000, 545000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [545000, 546000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.13896e-06
+   Incoming Energy [546000, 547000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.25991e-06
+   Incoming Energy [547000, 548000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.03455e-06
+   Incoming Energy [548000, 549000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.8698e-06
+   Incoming Energy [549000, 550000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.65074e-06
+   Incoming Energy [550000, 551000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.17833e-06
+   Incoming Energy [551000, 552000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.06423e-06
+   Incoming Energy [552000, 553000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.83961e-06
+   Incoming Energy [553000, 554000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 5.53775e-06
+   Incoming Energy [554000, 555000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.35978e-06
+   Incoming Energy [555000, 556000)
+     Total Material
+       pulse-height                         2e-05 +/- 4.26401e-06
+   Incoming Energy [556000, 557000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.8422e-06
+   Incoming Energy [557000, 558000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 6.58971e-06
+   Incoming Energy [558000, 559000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 5.90412e-06
+   Incoming Energy [559000, 560000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.04612e-06
+   Incoming Energy [560000, 561000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.5732e-06
+   Incoming Energy [561000, 562000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.80056e-06
+   Incoming Energy [562000, 563000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.13896e-06
+   Incoming Energy [563000, 564000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.47918e-06
+   Incoming Energy [564000, 565000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.0603e-06
+   Incoming Energy [565000, 566000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.29532e-06
+   Incoming Energy [566000, 567000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.66667e-06
+   Incoming Energy [567000, 568000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.80752e-06
+   Incoming Energy [568000, 569000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.25631e-06
+   Incoming Energy [569000, 570000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.33971e-06
+   Incoming Energy [570000, 571000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.70519e-06
+   Incoming Energy [571000, 572000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.09272e-06
+   Incoming Energy [572000, 573000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 5.59942e-06
+   Incoming Energy [573000, 574000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.01261e-06
+   Incoming Energy [574000, 575000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.5732e-06
+   Incoming Energy [575000, 576000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.66399e-06
+   Incoming Energy [576000, 577000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.22233e-06
+   Incoming Energy [577000, 578000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 5.75159e-06
+   Incoming Energy [578000, 579000)
+     Total Material
+       pulse-height                         2.3e-05 +/- 4.68287e-06
+   Incoming Energy [579000, 580000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.8698e-06
+   Incoming Energy [580000, 581000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.6309e-06
+   Incoming Energy [581000, 582000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 6.06697e-06
+   Incoming Energy [582000, 583000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 4.89898e-06
+   Incoming Energy [583000, 584000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.58741e-06
+   Incoming Energy [584000, 585000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.66667e-06
+   Incoming Energy [585000, 586000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.97892e-06
+   Incoming Energy [586000, 587000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.03023e-06
+   Incoming Energy [587000, 588000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.5732e-06
+   Incoming Energy [588000, 589000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [589000, 590000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 6.11671e-06
+   Incoming Energy [590000, 591000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 5.59942e-06
+   Incoming Energy [591000, 592000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 4.96859e-06
+   Incoming Energy [592000, 593000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 7.16614e-06
+   Incoming Energy [593000, 594000)
+     Total Material
+       pulse-height                         2.8e-05 +/- 4.51261e-06
+   Incoming Energy [594000, 595000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.83961e-06
+   Incoming Energy [595000, 596000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.69512e-06
+   Incoming Energy [596000, 597000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 7.12018e-06
+   Incoming Energy [597000, 598000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.92461e-06
+   Incoming Energy [598000, 599000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.5149e-06
+   Incoming Energy [599000, 600000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.82228e-06
+   Incoming Energy [600000, 601000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.58741e-06
+   Incoming Energy [601000, 602000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.1595e-06
+   Incoming Energy [602000, 603000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.92461e-06
+   Incoming Energy [603000, 604000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 6.06697e-06
+   Incoming Energy [604000, 605000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.7735e-06
+   Incoming Energy [605000, 606000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.13896e-06
+   Incoming Energy [606000, 607000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.101e-06
+   Incoming Energy [607000, 608000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.80752e-06
+   Incoming Energy [608000, 609000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.35978e-06
+   Incoming Energy [609000, 610000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 7.16614e-06
+   Incoming Energy [610000, 611000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 5.89127e-06
+   Incoming Energy [611000, 612000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.57129e-06
+   Incoming Energy [612000, 613000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.18253e-06
+   Incoming Energy [613000, 614000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.42281e-06
+   Incoming Energy [614000, 615000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.80056e-06
+   Incoming Energy [615000, 616000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.35642e-06
+   Incoming Energy [616000, 617000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 6.97108e-06
+   Incoming Energy [617000, 618000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.18253e-06
+   Incoming Energy [618000, 619000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 6.03943e-06
+   Incoming Energy [619000, 620000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.93112e-06
+   Incoming Energy [620000, 621000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.86375e-06
+   Incoming Energy [621000, 622000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.66399e-06
+   Incoming Energy [622000, 623000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.21094e-06
+   Incoming Energy [623000, 624000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.83056e-06
+   Incoming Energy [624000, 625000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.19547e-06
+   Incoming Energy [625000, 626000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [626000, 627000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.48276e-06
+   Incoming Energy [627000, 628000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 5.33617e-06
+   Incoming Energy [628000, 629000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.39681e-06
+   Incoming Energy [629000, 630000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.69512e-06
+   Incoming Energy [630000, 631000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.03023e-06
+   Incoming Energy [631000, 632000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.13554e-06
+   Incoming Energy [632000, 633000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.3739e-06
+   Incoming Energy [633000, 634000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.06423e-06
+   Incoming Energy [634000, 635000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.13896e-06
+   Incoming Energy [635000, 636000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 7.14284e-06
+   Incoming Energy [636000, 637000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 5.87668e-06
+   Incoming Energy [637000, 638000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.13896e-06
+   Incoming Energy [638000, 639000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.23691e-06
+   Incoming Energy [639000, 640000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.56283e-06
+   Incoming Energy [640000, 641000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.29532e-06
+   Incoming Energy [641000, 642000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.69512e-06
+   Incoming Energy [642000, 643000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.59047e-06
+   Incoming Energy [643000, 644000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.5732e-06
+   Incoming Energy [644000, 645000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.93112e-06
+   Incoming Energy [645000, 646000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.35978e-06
+   Incoming Energy [646000, 647000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.04612e-06
+   Incoming Energy [647000, 648000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.75159e-06
+   Incoming Energy [648000, 649000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.41573e-06
+   Incoming Energy [649000, 650000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.101e-06
+   Incoming Energy [650000, 651000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.19547e-06
+   Incoming Energy [651000, 652000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 7.55518e-06
+   Incoming Energy [652000, 653000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 6.42831e-06
+   Incoming Energy [653000, 654000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 6.06697e-06
+   Incoming Energy [654000, 655000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.13554e-06
+   Incoming Energy [655000, 656000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.87845e-06
+   Incoming Energy [656000, 657000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.54124e-06
+   Incoming Energy [657000, 658000)
+     Total Material
+       pulse-height                         2.7e-05 +/- 5.65953e-06
+   Incoming Energy [658000, 659000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.03023e-06
+   Incoming Energy [659000, 660000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.47918e-06
+   Incoming Energy [660000, 661000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.41573e-06
+   Incoming Energy [661000, 662000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.99326e-06
+   Incoming Energy [662000, 663000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.22233e-06
+   Incoming Energy [663000, 664000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.5149e-06
+   Incoming Energy [664000, 665000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.3739e-06
+   Incoming Energy [665000, 666000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.66667e-06
+   Incoming Energy [666000, 667000)
+     Total Material
+       pulse-height                         2.8e-05 +/- 5.33333e-06
+   Incoming Energy [667000, 668000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [668000, 669000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.4346e-06
+   Incoming Energy [669000, 670000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.89813e-06
+   Incoming Energy [670000, 671000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 6.36515e-06
+   Incoming Energy [671000, 672000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.51339e-06
+   Incoming Energy [672000, 673000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.80056e-06
+   Incoming Energy [673000, 674000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 7.0288e-06
+   Incoming Energy [674000, 675000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.35642e-06
+   Incoming Energy [675000, 676000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.88726e-06
+   Incoming Energy [676000, 677000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.32136e-06
+   Incoming Energy [677000, 678000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.18253e-06
+   Incoming Energy [678000, 679000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.42281e-06
+   Incoming Energy [679000, 680000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.89813e-06
+   Incoming Energy [680000, 681000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.41573e-06
+   Incoming Energy [681000, 682000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.89019e-06
+   Incoming Energy [682000, 683000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.7735e-06
+   Incoming Energy [683000, 684000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.0603e-06
+   Incoming Energy [684000, 685000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.5782e-06
+   Incoming Energy [685000, 686000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.72324e-06
+   Incoming Energy [686000, 687000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.07279e-06
+   Incoming Energy [687000, 688000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.38496e-06
+   Incoming Energy [688000, 689000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 6.30776e-06
+   Incoming Energy [689000, 690000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.21094e-06
+   Incoming Energy [690000, 691000)
+     Total Material
+       pulse-height                         2.7e-05 +/- 5.09605e-06
+   Incoming Energy [691000, 692000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.35642e-06
+   Incoming Energy [692000, 693000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 5.93823e-06
+   Incoming Energy [693000, 694000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.45288e-06
+   Incoming Energy [694000, 695000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.44115e-06
+   Incoming Energy [695000, 696000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.61419e-06
+   Incoming Energy [696000, 697000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 4.98381e-06
+   Incoming Energy [697000, 698000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.56283e-06
+   Incoming Energy [698000, 699000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.48276e-06
+   Incoming Energy [699000, 700000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.62372e-06
+   Incoming Energy [700000, 701000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [701000, 702000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.38496e-06
+   Incoming Energy [702000, 703000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.739e-06
+   Incoming Energy [703000, 704000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 6.03943e-06
+   Incoming Energy [704000, 705000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.44857e-06
+   Incoming Energy [705000, 706000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.25631e-06
+   Incoming Energy [706000, 707000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.48276e-06
+   Incoming Energy [707000, 708000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [708000, 709000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.8698e-06
+   Incoming Energy [709000, 710000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.4346e-06
+   Incoming Energy [710000, 711000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 7.28288e-06
+   Incoming Energy [711000, 712000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.04612e-06
+   Incoming Energy [712000, 713000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.80056e-06
+   Incoming Energy [713000, 714000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 5.94928e-06
+   Incoming Energy [714000, 715000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 7e-06
+   Incoming Energy [715000, 716000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.40707e-06
+   Incoming Energy [716000, 717000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 7.15203e-06
+   Incoming Energy [717000, 718000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 7.03239e-06
+   Incoming Energy [718000, 719000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 4.89898e-06
+   Incoming Energy [719000, 720000)
+     Total Material
+       pulse-height                         2.5e-05 +/- 4.35194e-06
+   Incoming Energy [720000, 721000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.41573e-06
+   Incoming Energy [721000, 722000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.45288e-06
+   Incoming Energy [722000, 723000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.21094e-06
+   Incoming Energy [723000, 724000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.6309e-06
+   Incoming Energy [724000, 725000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.66667e-06
+   Incoming Energy [725000, 726000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.62372e-06
+   Incoming Energy [726000, 727000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.03023e-06
+   Incoming Energy [727000, 728000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.71919e-06
+   Incoming Energy [728000, 729000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 6.74125e-06
+   Incoming Energy [729000, 730000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.51339e-06
+   Incoming Energy [730000, 731000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.739e-06
+   Incoming Energy [731000, 732000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.09272e-06
+   Incoming Energy [732000, 733000)
+     Total Material
+       pulse-height                         2.7e-05 +/- 5.09605e-06
+   Incoming Energy [733000, 734000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.55282e-06
+   Incoming Energy [734000, 735000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.8422e-06
+   Incoming Energy [735000, 736000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.25991e-06
+   Incoming Energy [736000, 737000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [737000, 738000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.65074e-06
+   Incoming Energy [738000, 739000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.23691e-06
+   Incoming Energy [739000, 740000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [740000, 741000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.3715e-06
+   Incoming Energy [741000, 742000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.35642e-06
+   Incoming Energy [742000, 743000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.55869e-06
+   Incoming Energy [743000, 744000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.17833e-06
+   Incoming Energy [744000, 745000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.742e-06
+   Incoming Energy [745000, 746000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.57129e-06
+   Incoming Energy [746000, 747000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.45967e-06
+   Incoming Energy [747000, 748000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.8422e-06
+   Incoming Energy [748000, 749000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 5.90412e-06
+   Incoming Energy [749000, 750000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.99326e-06
+   Incoming Energy [750000, 751000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.30135e-06
+   Incoming Energy [751000, 752000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.03455e-06
+   Incoming Energy [752000, 753000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.72431e-06
+   Incoming Energy [753000, 754000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 6.74499e-06
+   Incoming Energy [754000, 755000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.97892e-06
+   Incoming Energy [755000, 756000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 7.14284e-06
+   Incoming Energy [756000, 757000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.33971e-06
+   Incoming Energy [757000, 758000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.89019e-06
+   Incoming Energy [758000, 759000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [759000, 760000)
+     Total Material
+       pulse-height                         2.7e-05 +/- 4.46196e-06
+   Incoming Energy [760000, 761000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.21094e-06
+   Incoming Energy [761000, 762000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.26357e-06
+   Incoming Energy [762000, 763000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.57129e-06
+   Incoming Energy [763000, 764000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.80752e-06
+   Incoming Energy [764000, 765000)
+     Total Material
+       pulse-height                         0.0002 +/- 1.58274e-05
+   Incoming Energy [765000, 766000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.49709e-06
+   Incoming Energy [766000, 767000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 7e-06
+   Incoming Energy [767000, 768000)
+     Total Material
+       pulse-height                         5e-05 +/- 7.03526e-06
+   Incoming Energy [768000, 769000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.4346e-06
+   Incoming Energy [769000, 770000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.80092e-06
+   Incoming Energy [770000, 771000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 6.71498e-06
+   Incoming Energy [771000, 772000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.98917e-06
+   Incoming Energy [772000, 773000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.1595e-06
+   Incoming Energy [773000, 774000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.3161e-06
+   Incoming Energy [774000, 775000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.44857e-06
+   Incoming Energy [775000, 776000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 6.43852e-06
+   Incoming Energy [776000, 777000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.29532e-06
+   Incoming Energy [777000, 778000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.31402e-06
+   Incoming Energy [778000, 779000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 7.57721e-06
+   Incoming Energy [779000, 780000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.3161e-06
+   Incoming Energy [780000, 781000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 5.91523e-06
+   Incoming Energy [781000, 782000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.27565e-06
+   Incoming Energy [782000, 783000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.40707e-06
+   Incoming Energy [783000, 784000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.84702e-06
+   Incoming Energy [784000, 785000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.40707e-06
+   Incoming Energy [785000, 786000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.40707e-06
+   Incoming Energy [786000, 787000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.8422e-06
+   Incoming Energy [787000, 788000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.1595e-06
+   Incoming Energy [788000, 789000)
+     Total Material
+       pulse-height                         2.5e-05 +/- 5.75159e-06
+   Incoming Energy [789000, 790000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.42831e-06
+   Incoming Energy [790000, 791000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.3161e-06
+   Incoming Energy [791000, 792000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.68105e-06
+   Incoming Energy [792000, 793000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.1595e-06
+   Incoming Energy [793000, 794000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.35642e-06
+   Incoming Energy [794000, 795000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.49709e-06
+   Incoming Energy [795000, 796000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.63325e-06
+   Incoming Energy [796000, 797000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.61419e-06
+   Incoming Energy [797000, 798000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.5149e-06
+   Incoming Energy [798000, 799000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.45085e-06
+   Incoming Energy [799000, 800000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.74125e-06
+   Incoming Energy [800000, 801000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.43224e-06
+   Incoming Energy [801000, 802000)
+     Total Material
+       pulse-height                         5e-05 +/- 7.45356e-06
+   Incoming Energy [802000, 803000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.31402e-06
+   Incoming Energy [803000, 804000)
+     Total Material
+       pulse-height                         5e-05 +/- 7.8496e-06
+   Incoming Energy [804000, 805000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.62372e-06
+   Incoming Energy [805000, 806000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 7.31057e-06
+   Incoming Energy [806000, 807000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.35978e-06
+   Incoming Energy [807000, 808000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.93112e-06
+   Incoming Energy [808000, 809000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 5.89127e-06
+   Incoming Energy [809000, 810000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 6.17587e-06
+   Incoming Energy [810000, 811000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.85418e-06
+   Incoming Energy [811000, 812000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.99326e-06
+   Incoming Energy [812000, 813000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.88726e-06
+   Incoming Energy [813000, 814000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 7.39847e-06
+   Incoming Energy [814000, 815000)
+     Total Material
+       pulse-height                         4e-05 +/- 7.38549e-06
+   Incoming Energy [815000, 816000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.38496e-06
+   Incoming Energy [816000, 817000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 5.73048e-06
+   Incoming Energy [817000, 818000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.58971e-06
+   Incoming Energy [818000, 819000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.73525e-06
+   Incoming Energy [819000, 820000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.25631e-06
+   Incoming Energy [820000, 821000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 5.59942e-06
+   Incoming Energy [821000, 822000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 7.09175e-06
+   Incoming Energy [822000, 823000)
+     Total Material
+       pulse-height                         2.3e-05 +/- 5.09605e-06
+   Incoming Energy [823000, 824000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.55282e-06
+   Incoming Energy [824000, 825000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.10017e-06
+   Incoming Energy [825000, 826000)
+     Total Material
+       pulse-height                         5e-05 +/- 7.31679e-06
+   Incoming Energy [826000, 827000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [827000, 828000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 5.87668e-06
+   Incoming Energy [828000, 829000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.59047e-06
+   Incoming Energy [829000, 830000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.99326e-06
+   Incoming Energy [830000, 831000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.71498e-06
+   Incoming Energy [831000, 832000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.82228e-06
+   Incoming Energy [832000, 833000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.93112e-06
+   Incoming Energy [833000, 834000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.03239e-06
+   Incoming Energy [834000, 835000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 7.37111e-06
+   Incoming Energy [835000, 836000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.4643e-06
+   Incoming Energy [836000, 837000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 5.5732e-06
+   Incoming Energy [837000, 838000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 7.58188e-06
+   Incoming Energy [838000, 839000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.3715e-06
+   Incoming Energy [839000, 840000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.62372e-06
+   Incoming Energy [840000, 841000)
+     Total Material
+       pulse-height                         2.4e-05 +/- 5.14831e-06
+   Incoming Energy [841000, 842000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.5872e-06
+   Incoming Energy [842000, 843000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.58521e-06
+   Incoming Energy [843000, 844000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 7.15979e-06
+   Incoming Energy [844000, 845000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 7.31057e-06
+   Incoming Energy [845000, 846000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.01261e-06
+   Incoming Energy [846000, 847000)
+     Total Material
+       pulse-height                         4e-05 +/- 7.24743e-06
+   Incoming Energy [847000, 848000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.27324e-06
+   Incoming Energy [848000, 849000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 6.26921e-06
+   Incoming Energy [849000, 850000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.742e-06
+   Incoming Energy [850000, 851000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 5.3286e-06
+   Incoming Energy [851000, 852000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.10597e-06
+   Incoming Energy [852000, 853000)
+     Total Material
+       pulse-height                         5.5e-05 +/- 7.4366e-06
+   Incoming Energy [853000, 854000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.69388e-06
+   Incoming Energy [854000, 855000)
+     Total Material
+       pulse-height                         2.9e-05 +/- 5.55869e-06
+   Incoming Energy [855000, 856000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 5.8422e-06
+   Incoming Energy [856000, 857000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.64613e-06
+   Incoming Energy [857000, 858000)
+     Total Material
+       pulse-height                         3.6e-05 +/- 6.11671e-06
+   Incoming Energy [858000, 859000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 7.84702e-06
+   Incoming Energy [859000, 860000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.97216e-06
+   Incoming Energy [860000, 861000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.03455e-06
+   Incoming Energy [861000, 862000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.74125e-06
+   Incoming Energy [862000, 863000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.86375e-06
+   Incoming Energy [863000, 864000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 6.42831e-06
+   Incoming Energy [864000, 865000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.84895e-06
+   Incoming Energy [865000, 866000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.87845e-06
+   Incoming Energy [866000, 867000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 6.06697e-06
+   Incoming Energy [867000, 868000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 7.00937e-06
+   Incoming Energy [868000, 869000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.74125e-06
+   Incoming Energy [869000, 870000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [870000, 871000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.49709e-06
+   Incoming Energy [871000, 872000)
+     Total Material
+       pulse-height                         3e-05 +/- 5.02519e-06
+   Incoming Energy [872000, 873000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.03239e-06
+   Incoming Energy [873000, 874000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.24742e-06
+   Incoming Energy [874000, 875000)
+     Total Material
+       pulse-height                         2.8e-05 +/- 5.14045e-06
+   Incoming Energy [875000, 876000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.04612e-06
+   Incoming Energy [876000, 877000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.80752e-06
+   Incoming Energy [877000, 878000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.33971e-06
+   Incoming Energy [878000, 879000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.40707e-06
+   Incoming Energy [879000, 880000)
+     Total Material
+       pulse-height                         2.6e-05 +/- 5.43464e-06
+   Incoming Energy [880000, 881000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.41573e-06
+   Incoming Energy [881000, 882000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.25631e-06
+   Incoming Energy [882000, 883000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.25631e-06
+   Incoming Energy [883000, 884000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.87184e-06
+   Incoming Energy [884000, 885000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 6.1595e-06
+   Incoming Energy [885000, 886000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 7.12018e-06
+   Incoming Energy [886000, 887000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 7.02377e-06
+   Incoming Energy [887000, 888000)
+     Total Material
+       pulse-height                         5.5e-05 +/- 6.87184e-06
+   Incoming Energy [888000, 889000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.65074e-06
+   Incoming Energy [889000, 890000)
+     Total Material
+       pulse-height                         5.5e-05 +/- 8.57233e-06
+   Incoming Energy [890000, 891000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 7.01729e-06
+   Incoming Energy [891000, 892000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.17833e-06
+   Incoming Energy [892000, 893000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.03023e-06
+   Incoming Energy [893000, 894000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.13896e-06
+   Incoming Energy [894000, 895000)
+     Total Material
+       pulse-height                         6e-05 +/- 7.78499e-06
+   Incoming Energy [895000, 896000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 6.88946e-06
+   Incoming Energy [896000, 897000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.62372e-06
+   Incoming Energy [897000, 898000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.74125e-06
+   Incoming Energy [898000, 899000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.43224e-06
+   Incoming Energy [899000, 900000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.88359e-06
+   Incoming Energy [900000, 901000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.56283e-06
+   Incoming Energy [901000, 902000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 7.02377e-06
+   Incoming Energy [902000, 903000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 6.42831e-06
+   Incoming Energy [903000, 904000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 5.91523e-06
+   Incoming Energy [904000, 905000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.0603e-06
+   Incoming Energy [905000, 906000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 6.88946e-06
+   Incoming Energy [906000, 907000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.1101e-06
+   Incoming Energy [907000, 908000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.97892e-06
+   Incoming Energy [908000, 909000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.55282e-06
+   Incoming Energy [909000, 910000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.3161e-06
+   Incoming Energy [910000, 911000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.17833e-06
+   Incoming Energy [911000, 912000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.27324e-06
+   Incoming Energy [912000, 913000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 7.02377e-06
+   Incoming Energy [913000, 914000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.71498e-06
+   Incoming Energy [914000, 915000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 7.71722e-06
+   Incoming Energy [915000, 916000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.03023e-06
+   Incoming Energy [916000, 917000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 7.57721e-06
+   Incoming Energy [917000, 918000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.5782e-06
+   Incoming Energy [918000, 919000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.58971e-06
+   Incoming Energy [919000, 920000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.74125e-06
+   Incoming Energy [920000, 921000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.40707e-06
+   Incoming Energy [921000, 922000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.27324e-06
+   Incoming Energy [922000, 923000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.38496e-06
+   Incoming Energy [923000, 924000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.5872e-06
+   Incoming Energy [924000, 925000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.72324e-06
+   Incoming Energy [925000, 926000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.3161e-06
+   Incoming Energy [926000, 927000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 6.58357e-06
+   Incoming Energy [927000, 928000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.24742e-06
+   Incoming Energy [928000, 929000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.58971e-06
+   Incoming Energy [929000, 930000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 8.32666e-06
+   Incoming Energy [930000, 931000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.88726e-06
+   Incoming Energy [931000, 932000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 7.45085e-06
+   Incoming Energy [932000, 933000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.58357e-06
+   Incoming Energy [933000, 934000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.41573e-06
+   Incoming Energy [934000, 935000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 5.91523e-06
+   Incoming Energy [935000, 936000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.43224e-06
+   Incoming Energy [936000, 937000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.68105e-06
+   Incoming Energy [937000, 938000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.99326e-06
+   Incoming Energy [938000, 939000)
+     Total Material
+       pulse-height                         5.5e-05 +/- 8.21123e-06
+   Incoming Energy [939000, 940000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 7.17107e-06
+   Incoming Energy [940000, 941000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.22475e-06
+   Incoming Energy [941000, 942000)
+     Total Material
+       pulse-height                         4e-05 +/- 5.68535e-06
+   Incoming Energy [942000, 943000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.55282e-06
+   Incoming Energy [943000, 944000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.3161e-06
+   Incoming Energy [944000, 945000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.56283e-06
+   Incoming Energy [945000, 946000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 5.91523e-06
+   Incoming Energy [946000, 947000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.55282e-06
+   Incoming Energy [947000, 948000)
+     Total Material
+       pulse-height                         5.7e-05 +/- 7.14284e-06
+   Incoming Energy [948000, 949000)
+     Total Material
+       pulse-height                         5e-05 +/- 5.94588e-06
+   Incoming Energy [949000, 950000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 7.15203e-06
+   Incoming Energy [950000, 951000)
+     Total Material
+       pulse-height                         4.4e-05 +/- 6.86375e-06
+   Incoming Energy [951000, 952000)
+     Total Material
+       pulse-height                         6e-05 +/- 7.24743e-06
+   Incoming Energy [952000, 953000)
+     Total Material
+       pulse-height                         6.7e-05 +/- 8.17177e-06
+   Incoming Energy [953000, 954000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.88946e-06
+   Incoming Energy [954000, 955000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.09272e-06
+   Incoming Energy [955000, 956000)
+     Total Material
+       pulse-height                         4.3e-05 +/- 6.39681e-06
+   Incoming Energy [956000, 957000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.45288e-06
+   Incoming Energy [957000, 958000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 7.01729e-06
+   Incoming Energy [958000, 959000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.41573e-06
+   Incoming Energy [959000, 960000)
+     Total Material
+       pulse-height                         6.1e-05 +/- 7.09175e-06
+   Incoming Energy [960000, 961000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.10017e-06
+   Incoming Energy [961000, 962000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.69388e-06
+   Incoming Energy [962000, 963000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 6.56283e-06
+   Incoming Energy [963000, 964000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 7.71722e-06
+   Incoming Energy [964000, 965000)
+     Total Material
+       pulse-height                         6.3e-05 +/- 7.47454e-06
+   Incoming Energy [965000, 966000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.4346e-06
+   Incoming Energy [966000, 967000)
+     Total Material
+       pulse-height                         6.3e-05 +/- 7.86952e-06
+   Incoming Energy [967000, 968000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.19547e-06
+   Incoming Energy [968000, 969000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 7.17107e-06
+   Incoming Energy [969000, 970000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 6.11258e-06
+   Incoming Energy [970000, 971000)
+     Total Material
+       pulse-height                         3.4e-05 +/- 5.89813e-06
+   Incoming Energy [971000, 972000)
+     Total Material
+       pulse-height                         4e-05 +/- 7.10669e-06
+   Incoming Energy [972000, 973000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 7.31402e-06
+   Incoming Energy [973000, 974000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 7.44746e-06
+   Incoming Energy [974000, 975000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.69388e-06
+   Incoming Energy [975000, 976000)
+     Total Material
+       pulse-height                         6.3e-05 +/- 8.83691e-06
+   Incoming Energy [976000, 977000)
+     Total Material
+       pulse-height                         5.8e-05 +/- 6.84312e-06
+   Incoming Energy [977000, 978000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.98917e-06
+   Incoming Energy [978000, 979000)
+     Total Material
+       pulse-height                         3.9e-05 +/- 6.17833e-06
+   Incoming Energy [979000, 980000)
+     Total Material
+       pulse-height                         5.8e-05 +/- 7.54515e-06
+   Incoming Energy [980000, 981000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.10017e-06
+   Incoming Energy [981000, 982000)
+     Total Material
+       pulse-height                         6.4e-05 +/- 7.85217e-06
+   Incoming Energy [982000, 983000)
+     Total Material
+       pulse-height                         6.4e-05 +/- 7.45627e-06
+   Incoming Energy [983000, 984000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.17459e-06
+   Incoming Energy [984000, 985000)
+     Total Material
+       pulse-height                         4e-05 +/- 5.86033e-06
+   Incoming Energy [985000, 986000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 7.8264e-06
+   Incoming Energy [986000, 987000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.1767e-06
+   Incoming Energy [987000, 988000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 7.15203e-06
+   Incoming Energy [988000, 989000)
+     Total Material
+       pulse-height                         4.5e-05 +/- 6.41573e-06
+   Incoming Energy [989000, 990000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 7.71395e-06
+   Incoming Energy [990000, 991000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 7.17107e-06
+   Incoming Energy [991000, 992000)
+     Total Material
+       pulse-height                         6.4e-05 +/- 8.5894e-06
+   Incoming Energy [992000, 993000)
+     Total Material
+       pulse-height                         6.7e-05 +/- 7.79212e-06
+   Incoming Energy [993000, 994000)
+     Total Material
+       pulse-height                         6.8e-05 +/- 8.74787e-06
+   Incoming Energy [994000, 995000)
+     Total Material
+       pulse-height                         6.3e-05 +/- 7.7401e-06
+   Incoming Energy [995000, 996000)
+     Total Material
+       pulse-height                         6.7e-05 +/- 9.21735e-06
+   Incoming Energy [996000, 997000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.42281e-06
+   Incoming Energy [997000, 998000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 7.03455e-06
+   Incoming Energy [998000, 999000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 7.16614e-06
+   Incoming Energy [999000, 1000000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 7.44746e-06
+   Incoming Energy [1000000, 1001000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.5872e-06
+   Incoming Energy [1001000, 1002000)
+     Total Material
+       pulse-height                         5.9e-05 +/- 7.53376e-06
+   Incoming Energy [1002000, 1003000)
+     Total Material
+       pulse-height                         6.1e-05 +/- 7.77135e-06
+   Incoming Energy [1003000, 1004000)
+     Total Material
+       pulse-height                         6.1e-05 +/- 8.0271e-06
+   Incoming Energy [1004000, 1005000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 6.27565e-06
+   Incoming Energy [1005000, 1006000)
+     Total Material
+       pulse-height                         5.5e-05 +/- 7.70347e-06
+   Incoming Energy [1006000, 1007000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.87845e-06
+   Incoming Energy [1007000, 1008000)
+     Total Material
+       pulse-height                         5.7e-05 +/- 7.28288e-06
+   Incoming Energy [1008000, 1009000)
+     Total Material
+       pulse-height                         5.9e-05 +/- 7.79731e-06
+   Incoming Energy [1009000, 1010000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 7.31402e-06
+   Incoming Energy [1010000, 1011000)
+     Total Material
+       pulse-height                         6.4e-05 +/- 7.72246e-06
+   Incoming Energy [1011000, 1012000)
+     Total Material
+       pulse-height                         6.2e-05 +/- 7.62505e-06
+   Incoming Energy [1012000, 1013000)
+     Total Material
+       pulse-height                         5e-05 +/- 6.89019e-06
+   Incoming Energy [1013000, 1014000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 6.58741e-06
+   Incoming Energy [1014000, 1015000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.73525e-06
+   Incoming Energy [1015000, 1016000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 6.5782e-06
+   Incoming Energy [1016000, 1017000)
+     Total Material
+       pulse-height                         6.5e-05 +/- 7.83349e-06
+   Incoming Energy [1017000, 1018000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 5.75949e-06
+   Incoming Energy [1018000, 1019000)
+     Total Material
+       pulse-height                         6.1e-05 +/- 7.09175e-06
+   Incoming Energy [1019000, 1020000)
+     Total Material
+       pulse-height                         5.1e-05 +/- 6.74125e-06
+   Incoming Energy [1020000, 1021000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 7.42913e-06
+   Incoming Energy [1021000, 1022000)
+     Total Material
+       pulse-height                         5.8e-05 +/- 7.41007e-06
+   Incoming Energy [1022000, 1023000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 6.27324e-06
+   Incoming Energy [1023000, 1024000)
+     Total Material
+       pulse-height                         6.2e-05 +/- 6.93112e-06
+   Incoming Energy [1024000, 1025000)
+     Total Material
+       pulse-height                         5e-05 +/- 7.17741e-06
+   Incoming Energy [1025000, 1026000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 6.42281e-06
+   Incoming Energy [1026000, 1027000)
+     Total Material
+       pulse-height                         4e-05 +/- 6.19547e-06
+   Incoming Energy [1027000, 1028000)
+     Total Material
+       pulse-height                         6.5e-05 +/- 8.68936e-06
+   Incoming Energy [1028000, 1029000)
+     Total Material
+       pulse-height                         5e-05 +/- 7.03526e-06
+   Incoming Energy [1029000, 1030000)
+     Total Material
+       pulse-height                         4.1e-05 +/- 6.83056e-06
+   Incoming Energy [1030000, 1031000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 7.29189e-06
+   Incoming Energy [1031000, 1032000)
+     Total Material
+       pulse-height                         5.7e-05 +/- 8.07227e-06
+   Incoming Energy [1032000, 1033000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 6.5782e-06
+   Incoming Energy [1033000, 1034000)
+     Total Material
+       pulse-height                         5.7e-05 +/- 6.85418e-06
+   Incoming Energy [1034000, 1035000)
+     Total Material
+       pulse-height                         3.8e-05 +/- 5.99326e-06
+   Incoming Energy [1035000, 1036000)
+     Total Material
+       pulse-height                         5.7e-05 +/- 6.85418e-06
+   Incoming Energy [1036000, 1037000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.58741e-06
+   Incoming Energy [1037000, 1038000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 8.33879e-06
+   Incoming Energy [1038000, 1039000)
+     Total Material
+       pulse-height                         5.6e-05 +/- 7.69625e-06
+   Incoming Energy [1039000, 1040000)
+     Total Material
+       pulse-height                         7e-05 +/- 6.89019e-06
+   Incoming Energy [1040000, 1041000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.88359e-06
+   Incoming Energy [1041000, 1042000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.58741e-06
+   Incoming Energy [1042000, 1043000)
+     Total Material
+       pulse-height                         6.5e-05 +/- 7.01729e-06
+   Incoming Energy [1043000, 1044000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 7.03239e-06
+   Incoming Energy [1044000, 1045000)
+     Total Material
+       pulse-height                         5.7e-05 +/- 7.55518e-06
+   Incoming Energy [1045000, 1046000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.88726e-06
+   Incoming Energy [1046000, 1047000)
+     Total Material
+       pulse-height                         5.5e-05 +/- 7.83349e-06
+   Incoming Energy [1047000, 1048000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.88726e-06
+   Incoming Energy [1048000, 1049000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 6.42831e-06
+   Incoming Energy [1049000, 1050000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 7.02377e-06
+   Incoming Energy [1050000, 1051000)
+     Total Material
+       pulse-height                         4.7e-05 +/- 6.42831e-06
+   Incoming Energy [1051000, 1052000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 5.80056e-06
+   Incoming Energy [1052000, 1053000)
+     Total Material
+       pulse-height                         4.6e-05 +/- 6.87845e-06
+   Incoming Energy [1053000, 1054000)
+     Total Material
+       pulse-height                         5.2e-05 +/- 7.31402e-06
+   Incoming Energy [1054000, 1055000)
+     Total Material
+       pulse-height                         5.4e-05 +/- 7.44271e-06
+   Incoming Energy [1055000, 1056000)
+     Total Material
+       pulse-height                         3.5e-05 +/- 6.87184e-06
+   Incoming Energy [1056000, 1057000)
+     Total Material
+       pulse-height                         4.9e-05 +/- 7.03455e-06
+   Incoming Energy [1057000, 1058000)
+     Total Material
+       pulse-height                         5.3e-05 +/- 7.17107e-06
+   Incoming Energy [1058000, 1059000)
+     Total Material
+       pulse-height                         4.2e-05 +/- 6.0603e-06
+   Incoming Energy [1059000, 1060000)
+     Total Material
+       pulse-height                         3.7e-05 +/- 6.13896e-06
+   Incoming Energy [1060000, 1061000)
+     Total Material
+       pulse-height                         4.8e-05 +/- 6.58741e-06
+   Incoming Energy [1061000, 1062000)
+     Total Material
+       pulse-height                         3.1e-05 +/- 5.44857e-06
+   Incoming Energy [1062000, 1063000)
+     Total Material
+       pulse-height                         3.2e-05 +/- 5.66399e-06
+   Incoming Energy [1063000, 1064000)
+     Total Material
+       pulse-height                         3.3e-05 +/- 6.20443e-06
+   Incoming Energy [1064000, 1065000)
+     Total Material
+       pulse-height                         2.4e-05 +/- 4.29235e-06
+   Incoming Energy [1065000, 1066000)
+     Total Material
+       pulse-height                         2.5e-05 +/- 5e-06
+   Incoming Energy [1066000, 1067000)
+     Total Material
+       pulse-height                         2e-05 +/- 4.02015e-06
+   Incoming Energy [1067000, 1068000)
+     Total Material
+       pulse-height                         2.5e-05 +/- 4.79372e-06
+   Incoming Energy [1068000, 1069000)
+     Total Material
+       pulse-height                         1.7e-05 +/- 4.03395e-06
+   Incoming Energy [1069000, 1070000)
+     Total Material
+       pulse-height                         1.5e-05 +/- 3.5887e-06
+   Incoming Energy [1070000, 1071000)
+     Total Material
+       pulse-height                         1.8e-05 +/- 4.57927e-06
+   Incoming Energy [1071000, 1072000)
+     Total Material
+       pulse-height                         1.9e-05 +/- 3.94277e-06
+   Incoming Energy [1072000, 1073000)
+     Total Material
+       pulse-height                         1e-05 +/- 3.01511e-06
+   Incoming Energy [1073000, 1074000)
+     Total Material
+       pulse-height                         1.7e-05 +/- 3.77525e-06
+   Incoming Energy [1074000, 1075000)
+     Total Material
+       pulse-height                         2e-05 +/- 4.26401e-06
+   Incoming Energy [1075000, 1076000)
+     Total Material
+       pulse-height                         1.2e-05 +/- 3.26599e-06
+   Incoming Energy [1076000, 1077000)
+     Total Material
+       pulse-height                         1.9e-05 +/- 4.19114e-06
+   Incoming Energy [1077000, 1078000)
+     Total Material
+       pulse-height                         1.9e-05 +/- 3.94277e-06
+   Incoming Energy [1078000, 1079000)
+     Total Material
+       pulse-height                         9e-06 +/- 2.87623e-06
+   Incoming Energy [1079000, 1080000)
+     Total Material
+       pulse-height                         1.3e-05 +/- 3.37998e-06
+   Incoming Energy [1080000, 1081000)
+     Total Material
+       pulse-height                         1.7e-05 +/- 4.50701e-06
+   Incoming Energy [1081000, 1082000)
+     Total Material
+       pulse-height                         1.3e-05 +/- 3.93251e-06
+   Incoming Energy [1082000, 1083000)
+     Total Material
+       pulse-height                         1e-05 +/- 3.33333e-06
+   Incoming Energy [1083000, 1084000)
+     Total Material
+       pulse-height                         9e-06 +/- 2.87623e-06
+   Incoming Energy [1084000, 1085000)
+     Total Material
+       pulse-height                         1.3e-05 +/- 4.18149e-06
+   Incoming Energy [1085000, 1086000)
+     Total Material
+       pulse-height                         1e-05 +/- 3.01511e-06
+   Incoming Energy [1086000, 1087000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.61116e-06
+   Incoming Energy [1087000, 1088000)
+     Total Material
+       pulse-height                         6e-06 +/- 2.38683e-06
+   Incoming Energy [1088000, 1089000)
+     Total Material
+       pulse-height                         1.1e-05 +/- 3.45096e-06
+   Incoming Energy [1089000, 1090000)
+     Total Material
+       pulse-height                         1.4e-05 +/- 3.76588e-06
+   Incoming Energy [1090000, 1091000)
+     Total Material
+       pulse-height                         7e-06 +/- 2.56432e-06
+   Incoming Energy [1091000, 1092000)
+     Total Material
+       pulse-height                         1e-05 +/- 3.01511e-06
+   Incoming Energy [1092000, 1093000)
+     Total Material
+       pulse-height                         7e-06 +/- 3.25825e-06
+   Incoming Energy [1093000, 1094000)
+     Total Material
+       pulse-height                         8e-06 +/- 2.7266e-06
+   Incoming Energy [1094000, 1095000)
+     Total Material
+       pulse-height                         9e-06 +/- 3.20826e-06
+   Incoming Energy [1095000, 1096000)
+     Total Material
+       pulse-height                         1.3e-05 +/- 3.37998e-06
+   Incoming Energy [1096000, 1097000)
+     Total Material
+       pulse-height                         6e-06 +/- 2.38683e-06
+   Incoming Energy [1097000, 1098000)
+     Total Material
+       pulse-height                         8e-06 +/- 3.07482e-06
+   Incoming Energy [1098000, 1099000)
+     Total Material
+       pulse-height                         9e-06 +/- 2.87623e-06
+   Incoming Energy [1099000, 1100000)
+     Total Material
+       pulse-height                         7e-06 +/- 2.56432e-06
+   Incoming Energy [1100000, 1101000)
+     Total Material
+       pulse-height                         6e-06 +/- 2.38683e-06
+   Incoming Energy [1101000, 1102000)
+     Total Material
+       pulse-height                         1e-05 +/- 3.01511e-06
+   Incoming Energy [1102000, 1103000)
+     Total Material
+       pulse-height                         7e-06 +/- 2.56432e-06
+   Incoming Energy [1103000, 1104000)
+     Total Material
+       pulse-height                         4e-06 +/- 1.96946e-06
+   Incoming Energy [1104000, 1105000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1105000, 1106000)
+     Total Material
+       pulse-height                         1.3e-05 +/- 3.37998e-06
+   Incoming Energy [1106000, 1107000)
+     Total Material
+       pulse-height                         8e-06 +/- 2.7266e-06
+   Incoming Energy [1107000, 1108000)
+     Total Material
+       pulse-height                         1e-05 +/- 3.33333e-06
+   Incoming Energy [1108000, 1109000)
+     Total Material
+       pulse-height                         6e-06 +/- 2.38683e-06
+   Incoming Energy [1109000, 1110000)
+     Total Material
+       pulse-height                         8e-06 +/- 2.7266e-06
+   Incoming Energy [1110000, 1111000)
+     Total Material
+       pulse-height                         7e-06 +/- 2.93189e-06
+   Incoming Energy [1111000, 1112000)
+     Total Material
+       pulse-height                         4e-06 +/- 1.96946e-06
+   Incoming Energy [1112000, 1113000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1113000, 1114000)
+     Total Material
+       pulse-height                         7e-06 +/- 2.56432e-06
+   Incoming Energy [1114000, 1115000)
+     Total Material
+       pulse-height                         6e-06 +/- 2.38683e-06
+   Incoming Energy [1115000, 1116000)
+     Total Material
+       pulse-height                         9e-06 +/- 2.87623e-06
+   Incoming Energy [1116000, 1117000)
+     Total Material
+       pulse-height                         4e-06 +/- 1.96946e-06
+   Incoming Energy [1117000, 1118000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1118000, 1119000)
+     Total Material
+       pulse-height                         8e-06 +/- 2.7266e-06
+   Incoming Energy [1119000, 1120000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1120000, 1121000)
+     Total Material
+       pulse-height                         7e-06 +/- 2.56432e-06
+   Incoming Energy [1121000, 1122000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1122000, 1123000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1123000, 1124000)
+     Total Material
+       pulse-height                         7e-06 +/- 2.56432e-06
+   Incoming Energy [1124000, 1125000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1125000, 1126000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1126000, 1127000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1127000, 1128000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.61116e-06
+   Incoming Energy [1128000, 1129000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1129000, 1130000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1130000, 1131000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1131000, 1132000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1132000, 1133000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1133000, 1134000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1134000, 1135000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1135000, 1136000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1136000, 1137000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1137000, 1138000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1138000, 1139000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1139000, 1140000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1140000, 1141000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1141000, 1142000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1142000, 1143000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1143000, 1144000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1144000, 1145000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1145000, 1146000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1146000, 1147000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1147000, 1148000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1148000, 1149000)
+     Total Material
+       pulse-height                         4e-06 +/- 1.96946e-06
+   Incoming Energy [1149000, 1150000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1150000, 1151000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1151000, 1152000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1152000, 1153000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1153000, 1154000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1154000, 1155000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1155000, 1156000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1156000, 1157000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1157000, 1158000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1158000, 1159000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1159000, 1160000)
+     Total Material
+       pulse-height                         4e-06 +/- 1.96946e-06
+   Incoming Energy [1160000, 1161000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1161000, 1162000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1162000, 1163000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1163000, 1164000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1164000, 1165000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1165000, 1166000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1166000, 1167000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1167000, 1168000)
+     Total Material
+       pulse-height                         4e-06 +/- 1.96946e-06
+   Incoming Energy [1168000, 1169000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1169000, 1170000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1170000, 1171000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1171000, 1172000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1172000, 1173000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1173000, 1174000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1174000, 1175000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1175000, 1176000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1176000, 1177000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1177000, 1178000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1178000, 1179000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1179000, 1180000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1180000, 1181000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1181000, 1182000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1182000, 1183000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1183000, 1184000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1184000, 1185000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1185000, 1186000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1186000, 1187000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1187000, 1188000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1188000, 1189000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1189000, 1190000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1190000, 1191000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1191000, 1192000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1192000, 1193000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1193000, 1194000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1194000, 1195000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1195000, 1196000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1196000, 1197000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1197000, 1198000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1198000, 1199000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1199000, 1200000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1200000, 1201000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1201000, 1202000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1202000, 1203000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1203000, 1204000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1204000, 1205000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1205000, 1206000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1206000, 1207000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1207000, 1208000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1208000, 1209000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1209000, 1210000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1210000, 1211000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1211000, 1212000)
+     Total Material
+       pulse-height                         1.1e-05 +/- 3.14466e-06
+   Incoming Energy [1212000, 1213000)
+     Total Material
+       pulse-height                         2.2e-05 +/- 5.04124e-06
+   Incoming Energy [1213000, 1214000)
+     Total Material
+       pulse-height                         0.000126 +/- 1.09747e-05
+   Incoming Energy [1214000, 1215000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1215000, 1216000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1216000, 1217000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1217000, 1218000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1218000, 1219000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1219000, 1220000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1220000, 1221000)
+     Total Material
+       pulse-height                         0.000278 +/- 1.61795e-05
+   Incoming Energy [1221000, 1222000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1222000, 1223000)
+     Total Material
+       pulse-height                         0.000169 +/- 1.12542e-05
+   Incoming Energy [1223000, 1224000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1224000, 1225000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1225000, 1226000)
+     Total Material
+       pulse-height                         4e-06 +/- 1.96946e-06
+   Incoming Energy [1226000, 1227000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1227000, 1228000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1228000, 1229000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1229000, 1230000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1230000, 1231000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1231000, 1232000)
+     Total Material
+       pulse-height                         3e-06 +/- 1.71447e-06
+   Incoming Energy [1232000, 1233000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1233000, 1234000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1234000, 1235000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1235000, 1236000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1236000, 1237000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1237000, 1238000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1238000, 1239000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1239000, 1240000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1240000, 1241000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1241000, 1242000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1242000, 1243000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1243000, 1244000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1244000, 1245000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1245000, 1246000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1246000, 1247000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1247000, 1248000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1248000, 1249000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1249000, 1250000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1250000, 1251000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1251000, 1252000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1252000, 1253000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1253000, 1254000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1254000, 1255000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1255000, 1256000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1256000, 1257000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1257000, 1258000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1258000, 1259000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1259000, 1260000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1260000, 1261000)
+     Total Material
+       pulse-height                         1e-06 +/- 1e-06
+   Incoming Energy [1261000, 1262000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1262000, 1263000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1263000, 1264000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1264000, 1265000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1265000, 1266000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1266000, 1267000)
+     Total Material
+       pulse-height                         2e-06 +/- 1.40705e-06
+   Incoming Energy [1267000, 1268000)
+     Total Material
+       pulse-height                         5e-06 +/- 2.19043e-06
+   Incoming Energy [1268000, 1269000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1269000, 1270000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1270000, 1271000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1271000, 1272000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1272000, 1273000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1273000, 1274000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1274000, 1275000)
+     Total Material
+       pulse-height                         0.024421 +/- 0.000174236
+   Incoming Energy [1275000, 1276000)
+     Total Material
+       pulse-height                         0.000352 +/- 2.00746e-05
+   Incoming Energy [1276000, 1277000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1277000, 1278000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1278000, 1279000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1279000, 1280000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1280000, 1281000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1281000, 1282000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1282000, 1283000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1283000, 1284000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1284000, 1285000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1285000, 1286000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1286000, 1287000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1287000, 1288000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1288000, 1289000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1289000, 1290000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1290000, 1291000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1291000, 1292000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1292000, 1293000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1293000, 1294000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1294000, 1295000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1295000, 1296000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1296000, 1297000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1297000, 1298000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1298000, 1299000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1299000, 1300000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1300000, 1301000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1301000, 1302000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1302000, 1303000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1303000, 1304000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1304000, 1305000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1305000, 1306000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1306000, 1307000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1307000, 1308000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1308000, 1309000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1309000, 1310000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1310000, 1311000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1311000, 1312000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1312000, 1313000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1313000, 1314000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1314000, 1315000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1315000, 1316000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1316000, 1317000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1317000, 1318000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1318000, 1319000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1319000, 1320000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1320000, 1321000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1321000, 1322000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1322000, 1323000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1323000, 1324000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1324000, 1325000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1325000, 1326000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1326000, 1327000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1327000, 1328000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1328000, 1329000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1329000, 1330000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1330000, 1331000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1331000, 1332000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1332000, 1333000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1333000, 1334000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1334000, 1335000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1335000, 1336000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1336000, 1337000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1337000, 1338000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1338000, 1339000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1339000, 1340000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1340000, 1341000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1341000, 1342000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1342000, 1343000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1343000, 1344000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1344000, 1345000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1345000, 1346000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1346000, 1347000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1347000, 1348000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1348000, 1349000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1349000, 1350000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1350000, 1351000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1351000, 1352000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1352000, 1353000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1353000, 1354000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1354000, 1355000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1355000, 1356000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1356000, 1357000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1357000, 1358000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1358000, 1359000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1359000, 1360000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1360000, 1361000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1361000, 1362000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1362000, 1363000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1363000, 1364000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1364000, 1365000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1365000, 1366000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1366000, 1367000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1367000, 1368000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1368000, 1369000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1369000, 1370000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1370000, 1371000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1371000, 1372000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1372000, 1373000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1373000, 1374000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1374000, 1375000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1375000, 1376000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1376000, 1377000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1377000, 1378000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1378000, 1379000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1379000, 1380000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1380000, 1381000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1381000, 1382000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1382000, 1383000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1383000, 1384000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1384000, 1385000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1385000, 1386000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1386000, 1387000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1387000, 1388000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1388000, 1389000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1389000, 1390000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1390000, 1391000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1391000, 1392000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1392000, 1393000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1393000, 1394000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1394000, 1395000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1395000, 1396000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1396000, 1397000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1397000, 1398000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1398000, 1399000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1399000, 1400000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1400000, 1401000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1401000, 1402000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1402000, 1403000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1403000, 1404000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1404000, 1405000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1405000, 1406000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1406000, 1407000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1407000, 1408000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1408000, 1409000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1409000, 1410000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1410000, 1411000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1411000, 1412000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1412000, 1413000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1413000, 1414000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1414000, 1415000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1415000, 1416000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1416000, 1417000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1417000, 1418000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1418000, 1419000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1419000, 1420000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1420000, 1421000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1421000, 1422000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1422000, 1423000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1423000, 1424000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1424000, 1425000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1425000, 1426000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1426000, 1427000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1427000, 1428000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1428000, 1429000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1429000, 1430000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1430000, 1431000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1431000, 1432000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1432000, 1433000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1433000, 1434000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1434000, 1435000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1435000, 1436000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1436000, 1437000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1437000, 1438000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1438000, 1439000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1439000, 1440000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1440000, 1441000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1441000, 1442000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1442000, 1443000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1443000, 1444000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1444000, 1445000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1445000, 1446000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1446000, 1447000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1447000, 1448000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1448000, 1449000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1449000, 1450000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1450000, 1451000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1451000, 1452000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1452000, 1453000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1453000, 1454000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1454000, 1455000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1455000, 1456000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1456000, 1457000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1457000, 1458000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1458000, 1459000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1459000, 1460000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1460000, 1461000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1461000, 1462000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1462000, 1463000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1463000, 1464000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1464000, 1465000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1465000, 1466000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1466000, 1467000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1467000, 1468000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1468000, 1469000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1469000, 1470000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1470000, 1471000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1471000, 1472000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1472000, 1473000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1473000, 1474000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1474000, 1475000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1475000, 1476000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1476000, 1477000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1477000, 1478000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1478000, 1479000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1479000, 1480000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1480000, 1481000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1481000, 1482000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1482000, 1483000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1483000, 1484000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1484000, 1485000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1485000, 1486000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1486000, 1487000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1487000, 1488000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1488000, 1489000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1489000, 1490000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1490000, 1491000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1491000, 1492000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1492000, 1493000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1493000, 1494000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1494000, 1495000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1495000, 1496000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1496000, 1497000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1497000, 1498000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1498000, 1499000)
+     Total Material
+       pulse-height                         0 +/- 0
+   Incoming Energy [1499000, 1500000)
+     Total Material
+       pulse-height                         0 +/- 0

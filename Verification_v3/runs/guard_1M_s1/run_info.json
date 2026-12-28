@@ -1,0 +1,11 @@
+{
+  "case": "guard_1M_s1",
+  "source": "flood",
+  "n_geom": 28,
+  "n_tally": 24,
+  "batches": 100,
+  "particles": 10000,
+  "histories": 1000000,
+  "seed": 1,
+  "purpose": "Yeniden üretim: Guard_Ring_Test/statepoint.100.h5"
+}

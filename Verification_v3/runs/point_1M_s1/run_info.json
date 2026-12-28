@@ -1,0 +1,11 @@
+{
+  "case": "point_1M_s1",
+  "source": "point",
+  "n_geom": 24,
+  "n_tally": 24,
+  "batches": 100,
+  "particles": 10000,
+  "histories": 1000000,
+  "seed": 1,
+  "purpose": "Yeniden üretim: Point_Source_511keV/1M/statepoint.100.h5 (eksik 1M betiğinin yerine)"
+}

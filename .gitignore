@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# OpenMC: large, regenerated on every run (statepoints are kept, analysis reads them)
+summary.h5
+
+# Editor / OS
+.vscode/
+.idea/
+*~
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "case": "flood_1M_s2",
+  "source": "flood",
+  "n_geom": 24,
+  "n_tally": 24,
+  "batches": 100,
+  "particles": 10000,
+  "histories": 1000000,
+  "seed": 2,
+  "purpose": "Bağımsız flood kopyası: std_dev tahminini doğrular"
+}
